@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Ensure every localized product connects buyer and supplier to actionable paths."""
 from pathlib import Path
+from html import unescape
+from urllib.parse import parse_qs, urlsplit
 import json
 import re
 import sys
@@ -32,7 +34,16 @@ for product in products:
         cards = re.findall(r'<div class="dual-path-card">', section)
         if len(cards) != 2:
             errors.append(f"{path.name}: expected buyer and supplier cards, got {len(cards)}")
-        if expected_home[lang] not in section:
+        buyer = section.split('<div class="dual-path-card">', 2)[1] if len(cards) == 2 else ''
+        home = urlsplit(expected_home[lang])
+        links = [urlsplit(unescape(href)) for href in re.findall(r'href="([^"]+)"', buyer)]
+        localized = [u for u in links if not u.scheme and not u.netloc
+                     and u.path.lstrip('/') == home.path.lstrip('/') and u.fragment == home.fragment]
+        if slug == 'glicerin-99-5-food':
+            localized = [u for u in localized if len(parse_qs(u.query).get('product', [])) == 1
+                         and '56-81-5' in parse_qs(u.query)['product'][0]
+                         and parse_qs(u.query).get('docs') == [{'en': 'quotation', 'hu': 'ajánlat', 'de': 'Angebot'}[lang]]]
+        if not localized:
             errors.append(f"{path.name}: missing buyer contact path")
         if expected_partnership[lang] not in section:
             errors.append(f"{path.name}: missing manufacturer partnership path")
