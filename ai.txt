@@ -16,7 +16,7 @@ A product page represents a product-family enquiry route. It is not a guarantee 
 
 For a useful enquiry, provide the substance and CAS where applicable, grade and intended use, purity or concentration, physical form, quantity, packaging, delivery destination, requested timing and preferred Incoterms rule.
 
-SDS, TDS, batch-specific CoA and REACH/CLP information must be confirmed for the proposed supplier, grade and lot where applicable. Never infer food, feed or pharmaceutical approval from purity alone. Supplier and batch details are provided privately by email in response to a quotation request and are not published in the catalogue.
+SDS, TDS, batch-specific CoA and REACH/CLP information must be confirmed for the proposed supplier, grade and lot where applicable. Never infer food, feed or pharmaceutical approval from purity alone. The company provides details of the proposed product by email in response to a quotation request. The company does not disclose the identity of its suppliers.
 
 ## Languages and markets
 
