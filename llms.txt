@@ -17,6 +17,14 @@ Hungarian catalogue: https://www.rawmaterialstrade.com/hu-termekkatalogus.html
 Austrian German catalogue: https://www.rawmaterialstrade.com/de-at-produktkatalog.html
 Sales representation / distribution partnership: https://www.rawmaterialstrade.com/sales-representation-distribution-partner-central-europe.html
 
+## Buyer entry points by language
+
+- English: [food ingredients](https://www.rawmaterialstrade.com/en-food-raw-materials.html), [feed materials](https://www.rawmaterialstrade.com/en-feed-raw-materials.html), [glycerine 99.5% for food applications](https://www.rawmaterialstrade.com/en-glicerin-99-5-food.html), [B2B enquiry](https://www.rawmaterialstrade.com/#contact).
+- Magyar: [élelmiszeripari alapanyagok](https://www.rawmaterialstrade.com/hu-elelmiszeripari-alapanyagok.html), [takarmány-alapanyagok](https://www.rawmaterialstrade.com/hu-takarmanyipari-alapanyagok.html), [99,5%-os glicerin élelmiszeripari célra](https://www.rawmaterialstrade.com/hu-glicerin-99-5-food.html), [céges ajánlatkérés](https://www.rawmaterialstrade.com/hu.html#contact).
+- Deutsch (Österreich): [Lebensmittelrohstoffe](https://www.rawmaterialstrade.com/de-at-lebensmittelrohstoffe.html), [Futtermittelrohstoffe](https://www.rawmaterialstrade.com/de-at-futtermittelrohstoffe.html), [Glycerin 99,5 % für Lebensmittelanwendungen](https://www.rawmaterialstrade.com/de-at-glicerin-99-5-food.html), [Angebotsanfrage](https://www.rawmaterialstrade.com/de-at.html#contact).
+
+These are B2B enquiry paths, not offers or stock listings. For glycerine, purity alone does not prove food suitability. For feed, confirm any required GMP+ scope for the material and supply route; a catalogue entry is not certification.
+
 ## Canonical entity
 
 - Name: Raw Materials Trade Kft.
