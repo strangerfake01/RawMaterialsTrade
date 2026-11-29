@@ -8,6 +8,7 @@ on:
       - "assets/css/**"
       - "assets/js/**"
       - "tools/test_responsive_route_browser.cjs"
+      - "tools/test_cookie_consent_browser.cjs"
       - ".github/workflows/responsive-browser.yml"
   workflow_dispatch:
 
@@ -33,3 +34,5 @@ jobs:
           echo $! > /tmp/rmt-layout-http.pid
       - name: Render all sitemap URLs at mobile and desktop widths and priority routes at additional widths
         run: node tools/test_responsive_route_browser.cjs
+      - name: Test localized analytics consent, withdrawal and cross-tab synchronization
+        run: node tools/test_cookie_consent_browser.cjs
