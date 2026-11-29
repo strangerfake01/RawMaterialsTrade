@@ -310,6 +310,20 @@ function initForm(){
   let widgetId=null;
   let turnstileReady=false;
   let turnstileStarted=false;
+  let submitting=false;
+  let retrySecurity=null;
+
+  const retrySecurityText={
+    en:'Retry security check',
+    hu:'Biztonsági ellenőrzés újraindítása',
+    'de-at':'Sicherheitsprüfung erneut starten'
+  }[lang]||'Retry security check';
+
+  const unconfirmedText={
+    en:'We could not confirm receipt of your enquiry. Your entries have been kept. Before resending, please check with',
+    hu:'Nem tudtuk visszaigazolni a megkeresés beérkezését. A megadott adatok megmaradtak. Újraküldés előtt kérjük, érdeklődjön ezen a címen:',
+    'de-at':'Wir konnten den Eingang Ihrer Anfrage nicht bestätigen. Ihre Eingaben bleiben erhalten. Bitte fragen Sie vor einem erneuten Versand nach bei'
+  }[lang];
 
   const turnstileText={
     en:'Please complete the Cloudflare security check.',
@@ -323,27 +337,78 @@ function initForm(){
     if(aField)aField.value=String(a);if(bField)bField.value=String(b);if(answer)answer.value='';
     if(question)question.textContent=`${a} + ${b} =`;if(started)started.value=String(Date.now());
   }
+  async function requestJson(url,options,timeoutMs){
+    const controller=new AbortController();
+    const timer=setTimeout(()=>controller.abort(),timeoutMs);
+    try{
+      const response=await fetch(url,Object.assign({},options,{signal:controller.signal}));
+      const payload=await response.json().catch(()=>null);
+      if(controller.signal.aborted)throw new Error('request_timed_out');
+      return {response,payload};
+    }finally{clearTimeout(timer);}
+  }
   async function loadScript(src){
     if(document.querySelector(`script[src="${src}"]`))return;
-    await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.async=true;s.defer=true;s.onload=resolve;s.onerror=reject;document.head.appendChild(s);});
+    await new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      const failed=()=>{clearTimeout(timer);script.remove();reject(new Error('turnstile_script_unavailable'));};
+      const timer=setTimeout(failed,10000);
+      script.src=src;script.async=true;script.defer=true;
+      script.onload=()=>{clearTimeout(timer);resolve();};
+      script.onerror=failed;
+      document.head.appendChild(script);
+    });
+  }
+  const turnstileScript='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+  function resetTurnstile(){
+    turnstileReady=false;
+    try{if(window.turnstile&&widgetId!==null)window.turnstile.reset(widgetId);}
+    catch(_){console.warn('RMT security widget reset failed');}
   }
   async function initTurnstile(){
-    if(turnstileStarted)return;
+    if(turnstileStarted||!turnstileBox)return;
     turnstileStarted=true;
-    if(!turnstileBox)return;
+    const retryFocused=retrySecurity===document.activeElement;
+    const restoreFocus=target=>{
+      if(retryFocused&&(document.activeElement===retrySecurity||document.activeElement===document.body))target?.focus();
+    };
+    if(retrySecurity)retrySecurity.disabled=true;
     try{
-      const response=await fetch(`${endpoint}/config`,{headers:{Accept:'application/json'},cache:'no-store',credentials:'same-origin'});
-      const cfg=await response.json().catch(()=>null);
+      const {response,payload:cfg}=await requestJson(`${endpoint}/config`,{headers:{Accept:'application/json'},cache:'no-store',credentials:'same-origin'},8000);
       if(!response.ok||!cfg||cfg.ok!==true||!cfg.siteKey)throw new Error('turnstile_config_unavailable');
-      await loadScript('https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit');
+      await loadScript(turnstileScript);
       await new Promise((resolve,reject)=>{let tries=0;const wait=()=>{if(window.turnstile)return resolve();if(++tries>100)return reject(new Error('turnstile_load_timeout'));setTimeout(wait,50)};wait()});
       turnstileBox.hidden=false;
-      widgetId=window.turnstile.render(turnstileBox,{sitekey:cfg.siteKey,action:cfg.action||'contact_form',theme:'light',size:'flexible',language:lang==='de-at'?'de':lang,'refresh-expired':'auto','refresh-timeout':'auto',callback:()=>{turnstileReady=true;show('','')},'expired-callback':()=>{turnstileReady=false},'error-callback':()=>{turnstileReady=false;show('error',turnstileText)}});
+      widgetId=window.turnstile.render(turnstileBox,{sitekey:cfg.siteKey,action:cfg.action||'contact_form',theme:'light',size:'flexible',language:lang==='de-at'?'de':lang,'refresh-expired':'auto','refresh-timeout':'auto',callback:()=>{turnstileReady=true;if(status?.textContent===turnstileText)show('','')},'expired-callback':()=>{turnstileReady=false},'error-callback':()=>{turnstileReady=false;show('error',turnstileText)}});
       if(submitButton)submitButton.disabled=false;
+      if(retrySecurity){
+        show('','');
+        retrySecurity.hidden=true;
+        retrySecurity.disabled=false;
+        restoreFocus(form.querySelector('input:not([type="hidden"]):not([tabindex="-1"])'));
+      }
     }catch(err){
       console.error('Turnstile initialization failed',err);
+      turnstileStarted=false;
+      turnstileReady=false;
+      if(!window.turnstile)document.querySelector(`script[src="${turnstileScript}"]`)?.remove();
+      turnstileBox.hidden=true;
       if(submitButton)submitButton.disabled=true;
       show('error',`${t.fail} office@rawmaterialstrade.com`);
+      if(!retrySecurity&&status){
+        retrySecurity=document.createElement('button');
+        retrySecurity.type='button';
+        retrySecurity.className='btn btn-outline btn-sm';
+        retrySecurity.dataset.rmtRetrySecurity='';
+        retrySecurity.textContent=retrySecurityText;
+        retrySecurity.addEventListener('click',()=>initTurnstile());
+        status.after(retrySecurity);
+      }
+      if(retrySecurity){
+        retrySecurity.hidden=false;
+        retrySecurity.disabled=false;
+        restoreFocus(retrySecurity);
+      }
     }
   }
   newMathChallenge();
@@ -363,6 +428,7 @@ function initForm(){
 
   form.addEventListener('submit',async e=>{
     e.preventDefault();
+    if(submitting)return;
     if(!form.checkValidity()){form.reportValidity();return;}
     const gdpr=document.getElementById('consentGdpr'),disc=document.getElementById('consentDisclaimer');
     if(gdpr&&!gdpr.checked){show('error',t.gdpr);return;}if(disc&&!disc.checked){show('error',t.disc);return;}
@@ -371,19 +437,27 @@ function initForm(){
     if(Date.now()-Number(started?.value||Date.now())<4000){show('error',t.fast);return;}
     const token=form.querySelector('input[name="cf-turnstile-response"]')?.value||'';
     if(!turnstileReady||!token){show('error',turnstileText);return;}
+    submitting=true;
     show('info',t.sending);if(submitButton)submitButton.disabled=true;
     try{
       const data=new FormData(form);
-      data.set('submitted_at',new Date().toISOString());data.set('page_url',window.location.href);data.set('page_title',document.title||'');data.set('language',lang);data.set('form_source','rawmaterialstrade.com');
-      const response=await fetch(endpoint,{method:'POST',body:data,headers:{Accept:'application/json'},credentials:'same-origin'});
-      const payload=await response.json().catch(()=>null);
-      if(!response.ok||!payload||payload.ok!==true)throw new Error(payload?.code||payload?.message||`HTTP ${response.status}`);
-      show('success',(payload.confirmationSent===true?form.dataset.successMsg:form.dataset.successBasicMsg)||t.sent);if(window.__rmtAnalyticsConsentGranted&&typeof window.gtag==='function'){window.gtag('event','generate_lead',{form_name:'b2b_inquiry',form_language:lang});}form.reset();newMathChallenge();turnstileReady=false;
-      if(window.turnstile&&widgetId!==null)window.turnstile.reset(widgetId);
+      data.set('submitted_at',new Date().toISOString());data.set('page_url',window.location.origin+window.location.pathname);data.set('page_title',document.title||'');data.set('language',lang);data.set('form_source','rawmaterialstrade.com');
+      const {response,payload}=await requestJson(endpoint,{method:'POST',body:data,headers:{Accept:'application/json'},credentials:'same-origin'},20000);
+      if(!response.ok||!payload||payload.ok!==true)throw new Error(`unconfirmed_http_${response.status}`);
+      show('success',(payload.confirmationSent===true?form.dataset.successMsg:form.dataset.successBasicMsg)||t.sent);
+      try{
+        const requestType=data.get('request_type');
+        const formRole=requestType==='buyer'?'buyer':requestType==='supplier_partnership'?'supplier':null;
+        if(formRole&&window.__rmtAnalyticsConsentGranted&&typeof window.gtag==='function'){
+          window.gtag('event','rfq_submission_acknowledged',{form_role:formRole,form_language:lang});
+        }
+      }catch(_){console.warn('RMT analytics event not recorded');}
+      form.reset();newMathChallenge();resetTurnstile();
     }catch(err){
-      console.error('RMT form submission failed',err);show('error',`${t.fail} office@rawmaterialstrade.com`);turnstileReady=false;
-      if(window.turnstile&&widgetId!==null)window.turnstile.reset(widgetId);
-    }finally{if(submitButton)submitButton.disabled=false;}
+      console.error('RMT form receipt not confirmed',err);
+      show('error',`${unconfirmedText} office@rawmaterialstrade.com`);
+      resetTurnstile();
+    }finally{submitting=false;if(submitButton)submitButton.disabled=false;}
   });
 }
 
