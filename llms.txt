@@ -98,7 +98,7 @@ These are B2B enquiry paths, not offers or stock listings. For glycerine, purity
 ## Certificates
 
 - [ISO 9001:2015 certificate](https://www.rawmaterialstrade.com/assets/images/certificates/cert-iso-9001-en.jpeg): Certificate 213198/A/0001/UK/En issued by United Registrar of Systems (URS). Scope: storage and wholesale of chemical and feed raw materials. Valid until 30 June 2027.
-- [GMP+ Feed Safety Assurance 2020 certificate](https://www.rawmaterialstrade.com/assets/documents/certificates/cert-gmp-plus-2020.pdf): Certificate 017055-01192.1, registration GMP063009, issued by United Registrar of Systems GmbH. Scope: trade in feed, feed materials and feed additives, storage and transshipment of feed. Valid until 3 July 2027.
+- [GMP+ Feed Safety Assurance 2020 certificate](https://www.rawmaterialstrade.com/assets/documents/certificates/cert-gmp-plus-2020.pdf): Certificate 017055-01192.1, registration GMP063009, issued by United Registrar of Systems GmbH. Scope: trade in feed, feed materials and feed additives, storage and transshipment of feed. Printed end date: 3 July 2027. The published multisite document lists the invoicing address; its validity depends on the main-office certificate. This is not product or batch certification.
 
 ## Two-sided B2B role
 
