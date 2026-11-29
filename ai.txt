@@ -10,6 +10,12 @@ Raw Materials Trade serves professional buyers, manufacturers, formulators, dist
 
 Trade is quotation-based and B2B only. The website is not a consumer webshop, has no public price list and does not provide online checkout.
 
+## Buyer workflow / Vevői ügymenet / Ablauf für Einkäufer
+
+- If the product variant is not yet known, describe the application. Raw Materials Trade clarifies requirements if needed and can compare suitable options. It issues its own written quotation for the proposed product and confirms available documentation and terms case by case. Orders are confirmed separately; an acknowledgement is not a quotation or order. Supplier identities are not disclosed. [Process](https://www.rawmaterialstrade.com/#procurement-journey) · [Enquiry](https://www.rawmaterialstrade.com/#contact).
+- Ha a termékváltozat még nem ismert, írja le a felhasználást. A Raw Materials Trade szükség esetén pontosítja az igényt, és segít összevetni a szóba jövő lehetőségeket. A javasolt termékre saját írásos ajánlatot ad, az elérhető dokumentumokat és a feltételeket ügyenként egyezteti. A rendelést külön igazolja vissza. Az automatikus beérkezési üzenet nem ajánlat és nem rendelés. A beszállító kilétét nem adja ki. [Process](https://www.rawmaterialstrade.com/hu.html#procurement-journey) · [Enquiry](https://www.rawmaterialstrade.com/hu.html#contact).
+- Wenn die Produktvariante noch nicht feststeht, beschreiben Sie die Anwendung. Raw Materials Trade klärt offene Anforderungen und vergleicht bei Bedarf geeignete Optionen. Das Unternehmen erstellt ein eigenes schriftliches Angebot und klärt die verfügbaren Unterlagen und Bedingungen im Einzelfall. Aufträge werden gesondert bestätigt; eine Eingangsbestätigung ist weder ein Angebot noch ein Auftrag. Lieferantenidentitäten werden nicht offengelegt. [Process](https://www.rawmaterialstrade.com/de-at.html#procurement-journey) · [Enquiry](https://www.rawmaterialstrade.com/de-at.html#contact).
+
 ## How to interpret catalogue pages
 
 A product page represents a product-family enquiry route. It is not a guarantee of stock, manufacturer identity, grade approval, supplier availability or delivery.
