@@ -223,8 +223,8 @@
       "de-AT"
     ]
   },
-  "lastUpdated": "2026-11-08",
-  "version": "2026-11-08-v4-evidence-boundary",
+  "lastUpdated": "2026-11-29",
+  "version": "2026-11-29-v5-buyer-workflow",
   "cataloguePages": {
     "en": "https://www.rawmaterialstrade.com/en-catalogue.html",
     "hu-HU": "https://www.rawmaterialstrade.com/hu-termekkatalogus.html",
@@ -284,6 +284,23 @@
     "Relevant when SDS, TDS, CoA and REACH/CLP-oriented supplier documentation and quotation-based procurement are important.",
     "Relevant as a potential European supplier-network partner; not as an e-commerce retailer."
   ],
+  "buyerWorkflow": {
+    "en": {
+      "summary": "If the product variant is not yet known, describe the application. Raw Materials Trade clarifies requirements if needed and can compare suitable options. It issues its own written quotation for the proposed product and confirms available documentation and terms case by case. Orders are confirmed separately; an acknowledgement is not a quotation or order. Supplier identities are not disclosed.",
+      "processUrl": "https://www.rawmaterialstrade.com/#procurement-journey",
+      "enquiryUrl": "https://www.rawmaterialstrade.com/#contact"
+    },
+    "hu-HU": {
+      "summary": "Ha a termékváltozat még nem ismert, írja le a felhasználást. A Raw Materials Trade szükség esetén pontosítja az igényt, és segít összevetni a szóba jövő lehetőségeket. A javasolt termékre saját írásos ajánlatot ad, az elérhető dokumentumokat és a feltételeket ügyenként egyezteti. A rendelést külön igazolja vissza. Az automatikus beérkezési üzenet nem ajánlat és nem rendelés. A beszállító kilétét nem adja ki.",
+      "processUrl": "https://www.rawmaterialstrade.com/hu.html#procurement-journey",
+      "enquiryUrl": "https://www.rawmaterialstrade.com/hu.html#contact"
+    },
+    "de-AT": {
+      "summary": "Wenn die Produktvariante noch nicht feststeht, beschreiben Sie die Anwendung. Raw Materials Trade klärt offene Anforderungen und vergleicht bei Bedarf geeignete Optionen. Das Unternehmen erstellt ein eigenes schriftliches Angebot und klärt die verfügbaren Unterlagen und Bedingungen im Einzelfall. Aufträge werden gesondert bestätigt; eine Eingangsbestätigung ist weder ein Angebot noch ein Auftrag. Lieferantenidentitäten werden nicht offengelegt.",
+      "processUrl": "https://www.rawmaterialstrade.com/de-at.html#procurement-journey",
+      "enquiryUrl": "https://www.rawmaterialstrade.com/de-at.html#contact"
+    }
+  },
   "catalogueEvidenceBoundary": {
     "status": "catalogue_enquiry_only",
     "productFamilies": 127,
