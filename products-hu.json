@@ -837,7 +837,7 @@
         "EC": [
           "231-793-3"
         ],
-        "formula": "ZnSO₄"
+        "formula": "ZnSO₄·H₂O"
       },
       "commercialContext": {
         "gradeOrConcentration": "A kínálható minőség, tisztaság, koncentráció és forma a kiválasztott beszállító aktuális dokumentációja alapján, kapcsolatfelvétel után igazolható.",
@@ -877,7 +877,7 @@
         "EC": [
           "231-793-3"
         ],
-        "formula": "ZnSO₄"
+        "formula": "Monohydrate: ZnSO₄·H₂O; heptahydrate: ZnSO₄·7H₂O"
       },
       "commercialContext": {
         "gradeOrConcentration": "A kínálható minőség, tisztaság, koncentráció és forma a kiválasztott beszállító aktuális dokumentációja alapján, kapcsolatfelvétel után igazolható.",
@@ -917,7 +917,7 @@
         "EC": [
           "201-069-1"
         ],
-        "formula": "C₆H₈O₇"
+        "formula": "Anhydrous: C₆H₈O₇; monohydrate: C₆H₈O₇·H₂O"
       },
       "commercialContext": {
         "gradeOrConcentration": "A kínálható minőség, tisztaság, koncentráció és forma a kiválasztott beszállító aktuális dokumentációja alapján, kapcsolatfelvétel után igazolható.",
@@ -1931,7 +1931,7 @@
         "EC": [
           "233-140-8"
         ],
-        "formula": "CaCl₂"
+        "formula": "CaCl₂·2H₂O"
       },
       "commercialContext": {
         "gradeOrConcentration": "A kínálható minőség, tisztaság, koncentráció és forma a kiválasztott beszállító aktuális dokumentációja alapján, kapcsolatfelvétel után igazolható.",
@@ -2873,25 +2873,27 @@
     {
       "id": "mangan-oxid-feed",
       "entityType": "ChemicalSubstance",
-      "name": "Mangán-oxid",
+      "name": "Mangán(II)-oxid",
       "alternateNames": [
-        "Mangán-oxid",
-        "Manganese dioxide",
-        "Mangan(IV)-oxid"
+        "Mangán(II)-oxid",
+        "Manganese(II) oxide",
+        "Manganous oxide"
       ],
-      "description": "Mangán-oxid — Mangán-oxid termékkör; pontos oxidációs állapot Product-specific — confirm exact CAS/component identity from SDS/TDS. A konkrét minőség, koncentráció és dokumentáció B2B ajánlatkérés során kerül megerősítésre.",
+      "description": "A 1344-43-0 CAS-számú mangán(II)-oxid (MnO) takarmány-adalékanyagként szerepel az EU nyilvántartásában, meghatározott összetételi és felhasználási feltételekkel. A kínált anyag megfelelőségét az adott engedélyezési feltételek és a beszállítói dokumentáció alapján kell igazolni.",
       "categories": [
         "Takarmányipari segédanyagok"
       ],
       "applications": [
-        "Takarmányipari mikroelem, kerámia, üvegipar és oxidációs rendszerek."
+        "Takarmány-adalékanyagként kizárólag akkor használható, ha a pontos anyag megfelel az aktuális EU-engedélyezési feltételeknek, és a beszállítói dokumentáció igazolja az alkalmasságot."
       ],
       "identity": {
         "CAS": [
           "1344-43-0"
         ],
-        "EC": null,
-        "formula": null
+        "EC": [
+          "215-695-8"
+        ],
+        "formula": "MnO"
       },
       "commercialContext": {
         "gradeOrConcentration": "A kínálható minőség, tisztaság, koncentráció és forma a kiválasztott beszállító aktuális dokumentációja alapján, kapcsolatfelvétel után igazolható.",
@@ -4268,7 +4270,11 @@
         "Élelmiszeripari segédanyagok"
       ],
       "applications": [
-        "pH-beállítás, fémfelület-kezelés, vízkezelés, regenerálás és élelmiszeripari alkalmazás gyógyszerkönyvi minőség esetén."
+        "fémfelület-kezelés",
+        "pH-beállítás és vízkezelés",
+        "tisztítás és vízkőtelenítés",
+        "vegyipari szintézis",
+        "élelmiszeripari, ezen belül E507-célú felhasználás kizárólag a pontos minőség, tervezett alkalmazás és beszállítói dokumentáció megerősítése esetén"
       ],
       "identity": {
         "CAS": [
@@ -4869,8 +4875,8 @@
     },
     {
       "id": "copper-oxide-feed",
-      "entityType": "DefinedTerm",
-      "name": "Réz(II)-oxid — takarmányipari orientáció",
+      "entityType": "ChemicalSubstance",
+      "name": "Réz(II)-oxid feed",
       "alternateNames": [
         "Réz(II)-oxid",
         "Réz-oxid"
@@ -4883,8 +4889,12 @@
         "takarmányipari beszerzés, aktuális beszállítói dokumentáció alapján"
       ],
       "identity": {
-        "CAS": "1317-38-0",
-        "EC": "215-269-1",
+        "CAS": [
+          "1317-38-0"
+        ],
+        "EC": [
+          "215-269-1"
+        ],
         "formula": "CuO"
       },
       "commercialContext": {

@@ -11,6 +11,7 @@ on:
       - "tools/test_cookie_consent_browser.cjs"
       - "tools/test_priority_rfq_browser.cjs"
       - "tools/test_catalogue_rfq_intent_browser.cjs"
+      - "tools/test_localized_rfq_relationships_browser.cjs"
       - ".github/workflows/responsive-browser.yml"
   workflow_dispatch:
 
@@ -44,3 +45,6 @@ jobs:
 
       - name: Test exact CAS search, localized enquiry intent and no-script fallback
         run: node tools/test_catalogue_rfq_intent_browser.cjs
+
+      - name: Test cross-language product enquiries and accessible tablet navigation
+        run: node tools/test_localized_rfq_relationships_browser.cjs

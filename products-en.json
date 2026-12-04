@@ -903,7 +903,7 @@
         "EC": [
           "231-793-3"
         ],
-        "formula": "ZnSO₄"
+        "formula": "ZnSO₄·H₂O"
       },
       "commercialContext": {
         "gradeOrConcentration": "Offered grade, purity, concentration and form are confirmed after contact from the selected supplier's current documents.",
@@ -947,7 +947,7 @@
         "EC": [
           "231-793-3"
         ],
-        "formula": "ZnSO₄"
+        "formula": "Monohydrate: ZnSO₄·H₂O; heptahydrate: ZnSO₄·7H₂O"
       },
       "commercialContext": {
         "gradeOrConcentration": "Offered grade, purity, concentration and form are confirmed after contact from the selected supplier's current documents.",
@@ -991,7 +991,7 @@
         "EC": [
           "201-069-1"
         ],
-        "formula": "C₆H₈O₇"
+        "formula": "Anhydrous: C₆H₈O₇; monohydrate: C₆H₈O₇·H₂O"
       },
       "commercialContext": {
         "gradeOrConcentration": "Offered grade, purity, concentration and form are confirmed after contact from the selected supplier's current documents.",
@@ -2087,7 +2087,7 @@
         "EC": [
           "233-140-8"
         ],
-        "formula": "CaCl₂"
+        "formula": "CaCl₂·2H₂O"
       },
       "commercialContext": {
         "gradeOrConcentration": "Offered grade, purity, concentration and form are confirmed after contact from the selected supplier's current documents.",
@@ -3099,26 +3099,27 @@
     {
       "id": "mangan-oxid-feed",
       "entityType": "ChemicalSubstance",
-      "name": "Manganese dioxide",
+      "name": "Manganese(II) oxide",
       "alternateNames": [
-        "Manganese dioxide",
-        "Mangán-oxid",
-        "Mangan(IV)-oxid"
+        "Manganese(II) oxide",
+        "Manganous oxide",
+        "Manganese monoxide"
       ],
-      "description": "Manganese dioxide is a B2B raw material listed in the Feed Additives & Feed Raw Materials portfolio. Final suitability, grade, concentration and documentation are confirmed individually for each inquiry.",
+      "description": "Manganese(II) oxide (CAS 1344-43-0; MnO) is listed as a feed additive in the EU Register under specific composition and use conditions. Confirm that the offered material meets the applicable authorisation conditions and supplier documentation.",
       "categories": [
         "Feed Additives & Feed Raw Materials"
       ],
       "applications": [
-        "feed-industry use subject to supplier documentation and GMP+ scope",
-        "mineral or microelement systems where relevant"
+        "Feed-additive use only where the exact material meets the current EU authorisation conditions and the supplier documentation confirms suitability."
       ],
       "identity": {
         "CAS": [
           "1344-43-0"
         ],
-        "EC": null,
-        "formula": null
+        "EC": [
+          "215-695-8"
+        ],
+        "formula": "MnO"
       },
       "commercialContext": {
         "gradeOrConcentration": "Offered grade, purity, concentration and form are confirmed after contact from the selected supplier's current documents.",
@@ -4603,9 +4604,9 @@
       "applications": [
         "steel pickling and metal processing",
         "pH adjustment in water treatment",
-        "food additive (E507)",
         "cleaning and descaling",
-        "chemical synthesis"
+        "chemical synthesis",
+        "food-industry use, including E507, only if the exact grade, intended use and supplier documentation confirm suitability"
       ],
       "identity": {
         "CAS": [
@@ -5247,8 +5248,8 @@
     },
     {
       "id": "copper-oxide-feed",
-      "entityType": "DefinedTerm",
-      "name": "Copper(II) oxide — feed additive orientation",
+      "entityType": "ChemicalSubstance",
+      "name": "Copper(II) oxide",
       "alternateNames": [
         "Copper(II) oxide",
         "Cupric oxide"
@@ -5261,8 +5262,12 @@
         "feed-material sourcing subject to current supplier documentation"
       ],
       "identity": {
-        "CAS": "1317-38-0",
-        "EC": "215-269-1",
+        "CAS": [
+          "1317-38-0"
+        ],
+        "EC": [
+          "215-269-1"
+        ],
         "formula": "CuO"
       },
       "commercialContext": {
