@@ -1367,12 +1367,14 @@
         "Road Salt (Sodium Chloride)",
         "Streusalz (Natriumchlorid)"
       ],
-      "description": "Étkezési só — Élelmiszer-minőségű nátrium-klorid. A konkrét minőség, koncentráció és dokumentáció B2B ajánlatkérés során kerül megerősítésre.",
+      "description": "Élelmiszer-minőségű nátrium-klorid élelmiszer-feldolgozáshoz, ízesítéshez és tartósításhoz. A pontos specifikációt, kiszerelést és beszállítói dokumentációt ajánlatkérésenként erősítjük meg.",
       "categories": [
         "Élelmiszeripari segédanyagok"
       ],
       "applications": [
-        "Élelmiszeripari sózás, tartósítás, technológiai íz- és ozmotikus hatás."
+        "élelmiszer-feldolgozás és ízesítés",
+        "élelmiszerek tartósítása",
+        "egyéb élelmiszeripari felhasználás a pontos minőség és beszállítói dokumentáció megerősítése szerint"
       ],
       "identity": {
         "CAS": [
@@ -2643,7 +2645,7 @@
         "Magnesium Sulphate",
         "Magnesiumsulfat"
       ],
-      "description": "Magnézium-szulfát — Vízoldható magnézium- és szulfátforrás. A konkrét minőség, koncentráció és dokumentáció B2B ajánlatkérés során kerül megerősítésre.",
+      "description": "Vízoldható magnézium- és szulfátforrás. A hidratációs formát, a pontos minőséget és a dokumentált alkalmasságot a tervezett felhasználáshoz igazoljuk vissza.",
       "categories": [
         "Technikai vegyi anyagok",
         "Takarmányipari segédanyagok",
