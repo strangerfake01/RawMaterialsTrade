@@ -21,7 +21,7 @@
       "Industriechemikalien"
     ],
     "primary_category": "industrial",
-    "short_description_en": "Versatile ketone solvent. Miscible with water and most organic solvents. Widely used in coatings, adhesives and pharmaceutical manufacturing.",
+    "short_description_en": "Versatile ketone solvent. Miscible with water and most organic solvents. Used as an industrial solvent for coatings and adhesives. Pharmaceutical use of this listed grade is not confirmed.",
     "short_description_hu": "Aceton technikai, regenerált — Színtelen, gyorsan párolgó keton oldószer. A konkrét minőség, koncentráció és dokumentáció B2B ajánlatkérés során kerül megerősítésre.",
     "short_description_de": "Aceton — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Lösemittel für Beschichtungen, Klebstoffanwendungen, Harzlösung. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
     "what_it_is_en": "Acetone is a B2B chemical raw material used in industrial chemicals contexts. Final suitability depends on grade, concentration and supplier SDS/TDS/CoA documentation. Formula: (CH₃)₂CO.",
@@ -32,7 +32,7 @@
       "adhesives",
       "resin dissolution",
       "laboratory use",
-      "pharmaceutical manufacturing"
+      "pharmaceutical use only with separately documented suitable grade"
     ],
     "applications_hu": [
       "Zsírtalanítás, festék- és ragasztóipari oldószer, vegyipari köztes anyag."
@@ -42,7 +42,7 @@
       "Klebstoffanwendungen",
       "Harzlösung",
       "Laboranwendung",
-      "pharmazeutische Herstellung"
+      "pharmazeutische Verwendung nur mit separat nachgewiesener geeigneter Qualität"
     ],
     "technical_identity": {
       "cas": "67-64-1",
@@ -753,22 +753,22 @@
     "primary_category": "industrial",
     "short_description_en": "White crystalline salt primarily used as nitrogen fertiliser and in industrial chemical synthesis.",
     "short_description_hu": "Ammónium-szulfát — Nitrogén- és kéntartalmú kristályos só. A konkrét minőség, koncentráció és dokumentáció B2B ajánlatkérés során kerül megerősítésre.",
-    "short_description_de": "Ammoniumsulfat — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Stickstoffdünger, Lebensmittelzusatzstoff (E517), Flammschutzanwendungen. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
+    "short_description_de": "Ammoniumsulfat — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Stickstoffdünger, E517-Anwendung nur mit separat nachgewiesener Lebensmittelqualität, Flammschutzanwendungen. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
     "what_it_is_en": "Ammonium Sulphate is a B2B chemical raw material used in industrial chemicals contexts. Final suitability depends on grade, concentration and supplier SDS/TDS/CoA documentation. Formula: (NH₄)₂SO₄.",
     "what_it_is_hu": "A(z) Ammónium-szulfát a Raw Materials Trade Kft. B2B alapanyag-portfóliójának része. A végleges alkalmasságot, besorolást, kezelést, szállítást és szabályozási megfelelést hivatalos SDS/TDS/CoA és beszállítói dokumentáció alapján kell megerősíteni.",
     "what_it_is_de": "Ammoniumsulfat ist ein B2B-Chemierohstoff für industriechemikalien. Die endgültige Eignung hängt von Qualität, Konzentration und Lieferanten-SDS/TDS ab. Formel: (NH₄)₂SO₄.",
     "applications_en": [
       "nitrogen fertiliser",
-      "food additive (E517)",
+      "E517 use only with separately documented food-grade material",
       "flame retardant",
       "protein precipitation in biotechnology"
     ],
     "applications_hu": [
-      "Műtrágya- és takarmányipari alkalmazások, fermentációs technológiák és ipari tápanyag-bevitel."
+      "Műtrágyaipari és műszaki felhasználás. Élelmiszer- vagy takarmányipari alkalmasság ennél a technikai tételnél nincs igazolva."
     ],
     "applications_de": [
       "Stickstoffdünger",
-      "Lebensmittelzusatzstoff (E517)",
+      "E517-Anwendung nur mit separat nachgewiesener Lebensmittelqualität",
       "Flammschutzanwendungen",
       "Proteinfällung in der Biotechnologie"
     ],
@@ -5278,26 +5278,26 @@
       "Industriechemikalien"
     ],
     "primary_category": "industrial",
-    "short_description_en": "Fast-evaporating, water-miscible alcohol. Versatile solvent and disinfectant used across industrial, cosmetic and pharmaceutical applications.",
+    "short_description_en": "Fast-evaporating, water-miscible alcohol. Technical solvent for industrial applications. Pharmaceutical, cosmetic and biocidal suitability is not confirmed for this grade.",
     "short_description_hu": "Izopropil-alkohol technikai, regenerált — Gyorsan párolgó, vízzel elegyedő alkoholos oldószer. A konkrét minőség, koncentráció és dokumentáció B2B ajánlatkérés során kerül megerősítésre.",
-    "short_description_de": "Isopropylalkohol (IPA) — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Reinigung elektronischer Komponenten, Lösemittel in Pharma und Kosmetik, Oberflächendesinfektionsformulierungen. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
+    "short_description_de": "Isopropylalkohol (IPA) — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Reinigung elektronischer Komponenten, Pharma und Kosmetik nur mit separat nachgewiesener geeigneter Qualität, Keine bestätigte Eignung für Biozidanwendungen bei dieser Qualität. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
     "what_it_is_en": "Isopropyl Alcohol (IPA) is a B2B chemical raw material used in industrial chemicals, cosmetics & personal care contexts. Final suitability depends on grade, concentration and supplier SDS/TDS/CoA documentation. Formula: C₃H₇OH.",
     "what_it_is_hu": "A(z) Izopropil-alkohol technikai, regenerált a Raw Materials Trade Kft. B2B alapanyag-portfóliójának része. A végleges alkalmasságot, besorolást, kezelést, szállítást és szabályozási megfelelést hivatalos SDS/TDS/CoA és beszállítói dokumentáció alapján kell megerősíteni.",
     "what_it_is_de": "Isopropylalkohol (IPA) ist ein B2B-Chemierohstoff für industriechemikalien, kosmetik- und körperpflege-rohstoffe. Die endgültige Eignung hängt von Qualität, Konzentration und Lieferanten-SDS/TDS ab. Formel: C₃H₇OH.",
     "applications_en": [
       "electronic component cleaning",
-      "pharmaceutical and cosmetic solvent",
-      "surface disinfectant",
+      "pharmaceutical or cosmetic use only with separately documented suitable grade",
+      "biocidal use not confirmed for the listed grade",
       "printing inks",
       "laboratory solvent"
     ],
     "applications_hu": [
-      "Felülettisztítás, zsírtalanítás, elektronikai tisztítás és fertőtlenítő formulák."
+      "Műszaki felülettisztítás, zsírtalanítás és elektronikai tisztítás. Gyógyszeripari, kozmetikai és biocid alkalmasság erre a minőségre nincs igazolva."
     ],
     "applications_de": [
       "Reinigung elektronischer Komponenten",
-      "Lösemittel in Pharma und Kosmetik",
-      "Oberflächendesinfektionsformulierungen",
+      "Pharma und Kosmetik nur mit separat nachgewiesener geeigneter Qualität",
+      "Keine bestätigte Eignung für Biozidanwendungen bei dieser Qualität",
       "Druckfarben",
       "Laborlösungsmittel"
     ],
@@ -11338,26 +11338,26 @@
       "Industriechemikalien"
     ],
     "primary_category": "industrial",
-    "short_description_en": "Inorganic salt used as reducing agent, antioxidant and preservative. Important in water dechlorination and food preservation.",
+    "short_description_en": "Inorganic salt used as reducing agent, antioxidant and preservative. Used in water treatment. Food use requires separately documented food-grade material.",
     "short_description_hu": "Nátrium-metabiszulfit (nátrium-piroszulfit) — Redukáló hatású, kén-dioxidot felszabadító só. A konkrét minőség, koncentráció és dokumentáció B2B ajánlatkérés során kerül megerősítésre.",
-    "short_description_de": "Natriummetabisulfit — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Wasseraufbereitung (Dechlorierung), Lebensmittelkonservierungsstoff (E223), Brauerei- und Weinbereitungstechnologien. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
+    "short_description_de": "Natriummetabisulfit — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Wasseraufbereitung (Dechlorierung), E223-Anwendung nur mit separat nachgewiesener Lebensmittelqualität, Getränkeanwendungen nur mit separat nachgewiesener Lebensmittelqualität. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
     "what_it_is_en": "Sodium Metabisulphite is a B2B chemical raw material used in industrial chemicals, water treatment, food industry raw materials contexts. Final suitability depends on grade, concentration and supplier SDS/TDS/CoA documentation. Formula: Na₂S₂O₅.",
     "what_it_is_hu": "A(z) Nátrium-metabiszulfit (nátrium-piroszulfit) a Raw Materials Trade Kft. B2B alapanyag-portfóliójának része. A végleges alkalmasságot, besorolást, kezelést, szállítást és szabályozási megfelelést hivatalos SDS/TDS/CoA és beszállítói dokumentáció alapján kell megerősíteni.",
     "what_it_is_de": "Natriummetabisulfit ist ein B2B-Chemierohstoff für industriechemikalien, wasseraufbereitung, lebensmittelrohstoffe. Die endgültige Eignung hängt von Qualität, Konzentration und Lieferanten-SDS/TDS ab. Formel: Na₂S₂O₅.",
     "applications_en": [
       "water treatment (chlorine scavenging/dechlorination)",
-      "food preservative (E223)",
-      "brewing and winemaking",
+      "E223 use only with separately documented food-grade material",
+      "beverage use only with separately documented food-grade material",
       "photography",
       "gold ore processing"
     ],
     "applications_hu": [
-      "Élelmiszeripari tartósítás megfelelő minőségben, vízkezelés, textilipar és redukáló technológiák."
+      "Élelmiszeripari tartósítás csak külön igazolt élelmiszer-minőséggel, vízkezelés, textilipar és redukáló technológiák."
     ],
     "applications_de": [
       "Wasseraufbereitung (Dechlorierung)",
-      "Lebensmittelkonservierungsstoff (E223)",
-      "Brauerei- und Weinbereitungstechnologien",
+      "E223-Anwendung nur mit separat nachgewiesener Lebensmittelqualität",
+      "Getränkeanwendungen nur mit separat nachgewiesener Lebensmittelqualität",
       "Fotografie",
       "Goldaufbereitung"
     ],

@@ -28,7 +28,7 @@
         "Klebstoffanwendungen",
         "Harzlösung",
         "Laboranwendung",
-        "pharmazeutische Herstellung"
+        "pharmazeutische Verwendung nur mit separat nachgewiesener geeigneter Qualität"
       ],
       "identity": {
         "CAS": [
@@ -271,13 +271,13 @@
         "Ammonium Sulphate",
         "Ammónium-szulfát"
       ],
-      "description": "Ammoniumsulfat — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Stickstoffdünger, Lebensmittelzusatzstoff (E517), Flammschutzanwendungen. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
+      "description": "Ammoniumsulfat — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Stickstoffdünger, E517-Anwendung nur mit separat nachgewiesener Lebensmittelqualität, Flammschutzanwendungen. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
       "categories": [
         "Industriechemikalien"
       ],
       "applications": [
         "Stickstoffdünger",
-        "Lebensmittelzusatzstoff (E517)",
+        "E517-Anwendung nur mit separat nachgewiesener Lebensmittelqualität",
         "Flammschutzanwendungen",
         "Proteinfällung in der Biotechnologie"
       ],
@@ -1858,14 +1858,14 @@
         "Izopropil-alkohol technikai, regenerált",
         "Izopropil-alkohol technisch, regeneriert"
       ],
-      "description": "Isopropylalkohol (IPA) — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Reinigung elektronischer Komponenten, Lösemittel in Pharma und Kosmetik, Oberflächendesinfektionsformulierungen. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
+      "description": "Isopropylalkohol (IPA) — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Reinigung elektronischer Komponenten, Pharma und Kosmetik nur mit separat nachgewiesener geeigneter Qualität, Keine bestätigte Eignung für Biozidanwendungen bei dieser Qualität. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
       "categories": [
         "Industriechemikalien"
       ],
       "applications": [
         "Reinigung elektronischer Komponenten",
-        "Lösemittel in Pharma und Kosmetik",
-        "Oberflächendesinfektionsformulierungen",
+        "Pharma und Kosmetik nur mit separat nachgewiesener geeigneter Qualität",
+        "Keine bestätigte Eignung für Biozidanwendungen bei dieser Qualität",
         "Druckfarben",
         "Laborlösungsmittel"
       ],
@@ -3980,14 +3980,14 @@
         "Sodium Metabisulphite — Natriumpyrosulfit",
         "Nátrium-metabiszulfit (Natriumpyrosulfit)"
       ],
-      "description": "Natriummetabisulfit — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Wasseraufbereitung (Dechlorierung), Lebensmittelkonservierungsstoff (E223), Brauerei- und Weinbereitungstechnologien. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
+      "description": "Natriummetabisulfit — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Wasseraufbereitung (Dechlorierung), E223-Anwendung nur mit separat nachgewiesener Lebensmittelqualität, Getränkeanwendungen nur mit separat nachgewiesener Lebensmittelqualität. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
       "categories": [
         "Industriechemikalien"
       ],
       "applications": [
         "Wasseraufbereitung (Dechlorierung)",
-        "Lebensmittelkonservierungsstoff (E223)",
-        "Brauerei- und Weinbereitungstechnologien",
+        "E223-Anwendung nur mit separat nachgewiesener Lebensmittelqualität",
+        "Getränkeanwendungen nur mit separat nachgewiesener Lebensmittelqualität",
         "Fotografie",
         "Goldaufbereitung"
       ],

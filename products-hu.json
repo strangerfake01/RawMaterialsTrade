@@ -255,7 +255,7 @@
         "Technikai vegyi anyagok"
       ],
       "applications": [
-        "Műtrágya- és takarmányipari alkalmazások, fermentációs technológiák és ipari tápanyag-bevitel."
+        "Műtrágyaipari és műszaki felhasználás. Élelmiszer- vagy takarmányipari alkalmasság ennél a technikai tételnél nincs igazolva."
       ],
       "identity": {
         "CAS": [
@@ -1728,7 +1728,7 @@
         "Technikai vegyi anyagok"
       ],
       "applications": [
-        "Felülettisztítás, zsírtalanítás, elektronikai tisztítás és fertőtlenítő formulák."
+        "Műszaki felülettisztítás, zsírtalanítás és elektronikai tisztítás. Gyógyszeripari, kozmetikai és biocid alkalmasság erre a minőségre nincs igazolva."
       ],
       "identity": {
         "CAS": [
@@ -3694,7 +3694,7 @@
         "Technikai vegyi anyagok"
       ],
       "applications": [
-        "Élelmiszeripari tartósítás megfelelő minőségben, vízkezelés, textilipar és redukáló technológiák."
+        "Élelmiszeripari tartósítás csak külön igazolt élelmiszer-minőséggel, vízkezelés, textilipar és redukáló technológiák."
       ],
       "identity": {
         "CAS": [
