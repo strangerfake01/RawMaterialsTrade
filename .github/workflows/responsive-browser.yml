@@ -12,6 +12,7 @@ on:
       - "tools/test_priority_rfq_browser.cjs"
       - "tools/test_catalogue_rfq_intent_browser.cjs"
       - "tools/test_localized_rfq_relationships_browser.cjs"
+      - "tools/test_supplier_privacy_browser.cjs"
       - ".github/workflows/responsive-browser.yml"
   workflow_dispatch:
 
@@ -48,3 +49,6 @@ jobs:
 
       - name: Test cross-language product enquiries and accessible tablet navigation
         run: node tools/test_localized_rfq_relationships_browser.cjs
+
+      - name: Test seller and buyer consent, lazy security and no-script fallback
+        run: node tools/test_supplier_privacy_browser.cjs
