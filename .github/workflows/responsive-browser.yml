@@ -10,6 +10,7 @@ on:
       - "tools/test_responsive_route_browser.cjs"
       - "tools/test_cookie_consent_browser.cjs"
       - "tools/test_priority_rfq_browser.cjs"
+      - "tools/test_catalogue_rfq_intent_browser.cjs"
       - ".github/workflows/responsive-browser.yml"
   workflow_dispatch:
 
@@ -40,3 +41,6 @@ jobs:
 
       - name: Test targeted product enquiry prefill and verified submission events
         run: node tools/test_priority_rfq_browser.cjs
+
+      - name: Test exact CAS search, localized enquiry intent and no-script fallback
+        run: node tools/test_catalogue_rfq_intent_browser.cjs

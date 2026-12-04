@@ -77,17 +77,28 @@ function initCatalogue(){
   function hrefOf(card){
     return card.querySelector('a.product-detail-link,a[href$=".html"]')?.getAttribute('href')||'';
   }
+  const casPattern=/\b[0-9]{2,7}-[0-9]{2}-[0-9]\b/g;
+  const exactCAS=raw=>String(raw||'').trim().match(/^(?:CAS(?:\s*(?:No\.?|Nr\.?))?\s*:?\s*)?([0-9]{2,7})\s*[-–—−]\s*([0-9]{2})\s*[-–—−]\s*([0-9])$/i)?.slice(1).join('-')||'';
+  const inCategory=card=>filter==='all'||(card.dataset.categories||'').split(/\s+/).includes(filter);
   function productInfo(card){
     const title=titleOf(card);
-    return {card,title,href:hrefOf(card),hay:normalize(`${title} ${card.dataset.name||''} ${card.textContent||''}`),cats:card.dataset.categories||''};
+    return {card,title,href:hrefOf(card),hay:normalize(`${title} ${card.dataset.name||''} ${card.textContent||''}`),cas:new Set((card.dataset.name||'').match(casPattern)||[])};
   }
   const products=cards.map(productInfo);
+  const infoByCard=new Map(products.map(info=>[info.card,info]));
   function scoreProduct(info,rawQuery){
+    const cas=exactCAS(rawQuery);
+    if(cas)return info.cas.has(cas)?0:9999;
     const q=normalize(rawQuery);
     if(!q)return 9999;
     const hay=info.hay;
     const title=normalize(info.title);
-    if(hay.includes(q))return title.includes(q)?0:1;
+    if(title.includes(q))return 0;
+    if(hay.includes(q))return 1;
+    if(q.length>=4&&!q.includes(' ')){
+      const titleDistance=Math.min(...title.split(' ').filter(token=>token.length>=3).map(token=>levenshtein(q,token)));
+      if(titleDistance<=Math.max(1,Math.floor(q.length*.2)))return 1+titleDistance/10;
+    }
     const qTokens=q.split(' ').filter(Boolean);
     const hTokens=hay.split(' ').filter(Boolean);
     let total=0, matched=0;
@@ -105,7 +116,7 @@ function initCatalogue(){
       if(best<=tolerance){matched++;total+=best;} else total+=6;
     }
     if(!qTokens.length)return 9999;
-    return matched?total+(qTokens.length-matched)*4:9999;
+    return matched?2+total+(qTokens.length-matched)*4:9999;
   }
   function closeAll(){accordions.forEach(cat=>{cat.open=false;});}
   function openOnly(target){accordions.forEach(cat=>{cat.open=(cat===target);});}
@@ -118,13 +129,16 @@ function initCatalogue(){
     box.className='product-suggestions';
     box.setAttribute('role','listbox');
     box.setAttribute('aria-label',labels.suggest);
-    search.parentElement?.appendChild(box);
+    const tools=search.closest('.catalogue-tools');
+    if(tools)tools.querySelector('.filter-chips')?.after(box);
+    if(!box.isConnected)search.parentElement?.after(box);
     return box;
   }
   function suggestionCandidates(q){
     const nq=normalize(q);
     if(nq.length<2)return [];
     return products
+      .filter(info=>inCategory(info.card))
       .map(info=>({...info,score:scoreProduct(info,q)}))
       .filter(info=>info.score<9999)
       .sort((a,b)=>a.score-b.score || a.title.localeCompare(b.title))
@@ -174,15 +188,14 @@ function initCatalogue(){
   function productMatchesQuery(card,q){
     const nq=normalize(q);
     if(!nq)return true;
-    const info=products.find(p=>p.card===card)||productInfo(card);
-    return scoreProduct(info,nq)<=Math.max(2,Math.floor(nq.length*.55));
+    const info=infoByCard.get(card);
+    return scoreProduct(info,q)<=Math.max(2,Math.floor(nq.length*.55));
   }
   function applyVisibility(){
     const q=(search?.value||'').trim();
     let visible=0;
     cards.forEach(card=>{
-      const cats=(card.dataset.categories||'').split(/\s+/);
-      const okCat=filter==='all'||cats.includes(filter);
+      const okCat=inCategory(card);
       const okQ=!q||productMatchesQuery(card,q);
       const show=okCat&&okQ;
       card.classList.toggle('hidden',!show);
@@ -199,7 +212,11 @@ function initCatalogue(){
     return {q,visible};
   }
   function run(source='init'){
-    applyVisibility();
+    const {q}=applyVisibility();
+    if(normalize(q)){
+      accordions.forEach(cat=>{cat.open=cat.style.display!=='none';});
+      return;
+    }
     if(source==='init') closeAll();
     if(source==='filter'){
       const box=document.getElementById('productSuggestions');
@@ -227,7 +244,7 @@ function initCatalogue(){
     run('filter');
   }));
   accordions.forEach(acc=>acc.addEventListener('toggle',()=>{
-    if(acc.open) accordions.forEach(other=>{if(other!==acc)other.open=false;});
+    if(acc.open&&!normalize(search?.value)) accordions.forEach(other=>{if(other!==acc)other.open=false;});
   }));
   run('init');
 }
@@ -236,7 +253,8 @@ function setDocsValue(docsSelect, requested){
   const d=String(requested).toLowerCase();
   const wantsAll=(d.includes('sds')&&d.includes('tds')&&d.includes('coa'))||d.includes('all')||d.includes('mindegyik')||d.includes('alle');
   if(wantsAll){
-    const all=[...docsSelect.options].find(o=>/multiple|all|több|mindegyik|mehrere|alle/i.test(o.text));
+    const options=[...docsSelect.options];
+    const all=options.find(o=>o.dataset.docsGroup==='sds-tds-coa')||options.find(o=>o.value&&/^(multiple|all|több|mindegyik|mehrere|alle)\b/i.test(o.text.trim()));
     if(all){docsSelect.value=all.value||all.text;return;}
   }
   const tokens=d.split(/[\/,+;|]/).map(x=>x.trim()).filter(Boolean);
@@ -246,26 +264,16 @@ function setDocsValue(docsSelect, requested){
   }
 }
 function buildPrefillMessage(lang, product, docs){
-  const hasDocs=docs&&String(docs).toLowerCase().includes('sds');
-  if(lang==='hu') return `Érdeklődés a következő termékkel kapcsolatban: ${product}${hasDocs ? '\nIgényelt dokumentáció: '+docs : ''}`;
-  if(lang==='de-at') return `Anfrage zum Produkt: ${product}${hasDocs ? '\nBenötigte Dokumentation: '+docs : ''}`;
-  return `Inquiry regarding product: ${product}${hasDocs ? '\nRequested documentation: '+docs : ''}`;
-}
-function initProductBuyerJourney(){
-  // Reuse the existing product-specific RFQ link: it already carries the
-  // verified product label and selected documentation intent in the URL.
-  // Do not synthesize identity, CAS or stock claims from the page heading.
-  const section=document.querySelector('.product-dual-path');
-  if(!section)return;
-  const buyer=section.querySelector('.dual-path-card a[href]');
-  const existing=[...document.querySelectorAll('a[href*="product="][href*="#contact"]')]
-    .find(link=>{try{return new URL(link.href,location.href).searchParams.has('product');}catch(_){return false;}});
-  if(!buyer||!existing)return;
-  const url=new URL(existing.href,location.href);
-  // Keep the buyer CTA as a quotation, not a document-only or availability request.
-  const lang=getLang();
-  url.searchParams.set('docs',lang==='hu'?'ajánlat':lang==='de-at'?'Angebot':'quotation');
-  buyer.href=url.pathname+url.search+url.hash;
+  const key=String(docs||'').trim().toLowerCase();
+  const intent=/^(availability|elérhetőség|verfügbarkeit)$/.test(key)?'availability':
+    /^(quotation|ajánlat|angebot)$/.test(key)?'quote':
+    /(?:sds|tds|coa|gmp)/i.test(key)?'documents':'general';
+  const labels={
+    en:{general:'Inquiry regarding product',quote:'Request for quotation',availability:'Request to confirm availability',documents:'Request for documentation',docs:'Requested documentation'},
+    hu:{general:'Érdeklődés a következő termékkel kapcsolatban',quote:'Ajánlatkérés',availability:'Elérhetőség egyeztetése',documents:'Dokumentáció kérése',docs:'Igényelt dokumentáció'},
+    'de-at':{general:'Anfrage zum Produkt',quote:'Angebotsanfrage',availability:'Anfrage zur Verfügbarkeit',documents:'Anfrage zu Unterlagen',docs:'Benötigte Dokumentation'}
+  }[lang];
+  return `${labels[intent]}: ${product}${intent==='documents' ? '\n'+labels.docs+': '+docs : ''}`;
 }
 function initProductPrefill(){document.querySelectorAll('.product-prefill').forEach(a=>a.addEventListener('click',()=>{const p=a.dataset.product||'';const d=a.dataset.docs||'';setTimeout(()=>{const product=document.getElementById('product');const docs=document.getElementById('docs');const msg=document.getElementById('message');const lang=getLang();if(product&&p)product.value=p;if(docs&&d)setDocsValue(docs,d);if(msg&&!msg.value&&p){msg.value=buildPrefillMessage(lang,p,d);}},60);}));}
 function initLanguagePreference(){
@@ -625,4 +633,4 @@ function initAnalyticsEvents(){
   const form=document.getElementById('inquiryForm');
   if(form){let started=false;const mark=()=>{if(started)return;started=true;send('form_start',{form_name:'b2b_inquiry'});};form.addEventListener('focusin',mark);form.addEventListener('submit',()=>send('form_submit_attempt',{form_name:'b2b_inquiry'}));}
 }
-document.addEventListener('DOMContentLoaded',()=>{initLanguagePreference();initNav();initCookieBanner();initFAQ();initCatalogue();initProductBuyerJourney();initProductPrefill();initQueryPrefill();initCertificateModals();initCategoryVisualState();initHeroHoverVideo();initHeroParallax();initForm();initSmoothScroll();initFloatingContact();initAnalyticsEvents();});
+document.addEventListener('DOMContentLoaded',()=>{initLanguagePreference();initNav();initCookieBanner();initFAQ();initCatalogue();initProductPrefill();initQueryPrefill();initCertificateModals();initCategoryVisualState();initHeroHoverVideo();initHeroParallax();initForm();initSmoothScroll();initFloatingContact();initAnalyticsEvents();});

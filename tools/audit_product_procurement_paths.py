@@ -39,13 +39,15 @@ for product in products:
         links = [urlsplit(unescape(href)) for href in re.findall(r'href="([^"]+)"', buyer)]
         localized = [u for u in links if not u.scheme and not u.netloc
                      and u.path.lstrip('/') == home.path.lstrip('/') and u.fragment == home.fragment]
-        if slug in ('glicerin-99-5-food', 'karbamid-ipari-kezeletlen-industrial'):
-            cas = {'glicerin-99-5-food': '56-81-5', 'karbamid-ipari-kezeletlen-industrial': '57-13-6'}[slug]
-            localized = [u for u in localized if len(parse_qs(u.query).get('product', [])) == 1
-                         and cas in parse_qs(u.query)['product'][0]
-                         and parse_qs(u.query).get('docs') == [{'en': 'quotation', 'hu': 'ajánlat', 'de': 'Angebot'}[lang]]]
-        if not localized:
-            errors.append(f"{path.name}: missing buyer contact path")
+        quote = {"en": "quotation", "hu": "ajánlat", "de": "Angebot"}[lang]
+        quote_hrefs = re.findall(r'href="([^"]*)"[^>]*>', html[:match.start()])
+        known = [parse_qs(urlsplit(unescape(href)).query).get("product", [])
+                 for href in quote_hrefs
+                 if parse_qs(urlsplit(unescape(href)).query).get("docs") == [quote]]
+        if not any(parse_qs(u.query).get("docs") == [quote]
+                   and parse_qs(u.query).get("product") in known
+                   and parse_qs(u.query).get("product") for u in localized):
+            errors.append(f"{path.name}: buyer CTA does not preserve the page's product and quote intent")
         if expected_partnership[lang] not in section:
             errors.append(f"{path.name}: missing manufacturer partnership path")
         if not re.search(r'<details class="sub-accordion rich-accordion b2b-summary">', html):

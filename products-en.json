@@ -19,7 +19,7 @@
         "Aceton — technisch, regeneriert",
         "Aceton technical, regenerated"
       ],
-      "description": "Versatile ketone solvent. Miscible with water and most organic solvents. Widely used in coatings, adhesives and pharmaceutical manufacturing.",
+      "description": "Versatile ketone solvent. Miscible with water and most organic solvents. Used as an industrial solvent for coatings and adhesives. Pharmaceutical use of this listed grade is not confirmed.",
       "categories": [
         "Industrial Chemicals"
       ],
@@ -28,7 +28,7 @@
         "adhesives",
         "resin dissolution",
         "laboratory use",
-        "pharmaceutical manufacturing"
+        "pharmaceutical use only with separately documented suitable grade"
       ],
       "identity": {
         "CAS": [
@@ -277,7 +277,7 @@
       ],
       "applications": [
         "nitrogen fertiliser",
-        "food additive (E517)",
+        "E517 use only with separately documented food-grade material",
         "flame retardant",
         "protein precipitation in biotechnology"
       ],
@@ -1859,14 +1859,14 @@
         "Isopropylalkohol (IPA) — technisch, regeneriert",
         "Izopropil-alkohol technical, regenerated"
       ],
-      "description": "Fast-evaporating, water-miscible alcohol. Versatile solvent and disinfectant used across industrial, cosmetic and pharmaceutical applications.",
+      "description": "Fast-evaporating, water-miscible alcohol. Technical solvent for industrial applications. Pharmaceutical, cosmetic and biocidal suitability is not confirmed for this grade.",
       "categories": [
         "Industrial Chemicals"
       ],
       "applications": [
         "electronic component cleaning",
-        "pharmaceutical and cosmetic solvent",
-        "surface disinfectant",
+        "pharmaceutical or cosmetic use only with separately documented suitable grade",
+        "biocidal use not confirmed for the listed grade",
         "printing inks",
         "laboratory solvent"
       ],
@@ -3981,14 +3981,14 @@
         "Nátrium-metabiszulfit (sodium pyrosulfite)",
         "Natriummetabisulfit — sodium pyrosulfite"
       ],
-      "description": "Inorganic salt used as reducing agent, antioxidant and preservative. Important in water dechlorination and food preservation.",
+      "description": "Inorganic salt used as reducing agent, antioxidant and preservative. Used in water treatment. Food use requires separately documented food-grade material.",
       "categories": [
         "Industrial Chemicals"
       ],
       "applications": [
         "water treatment (chlorine scavenging/dechlorination)",
-        "food preservative (E223)",
-        "brewing and winemaking",
+        "E223 use only with separately documented food-grade material",
+        "beverage use only with separately documented food-grade material",
         "photography",
         "gold ore processing"
       ],
