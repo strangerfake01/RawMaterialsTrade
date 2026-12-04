@@ -321,7 +321,8 @@ function initInquiryLanguageSwitch(){
     .then(data=>Array.isArray(data?.products)?data.products.find(row=>row[lang]===product):null)
     .catch(()=>null).finally(()=>clearTimeout(timer));
   document.querySelectorAll('.lang-switcher a[lang]').forEach(link=>{
-    const target=String(link.lang).toLowerCase();
+    const linkLocale=String(link.lang).toLowerCase();
+    const target=linkLocale==='de'?'de-at':linkLocale;
     if(!Object.hasOwn(byLang,target))return;
     const fallback=link.href;
     const href=mapping.then(row=>{

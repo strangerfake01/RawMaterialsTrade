@@ -17,6 +17,10 @@ class Assets(HTMLParser):
                'source': 'src', 'video': 'poster'}.get(tag)
         if key and values.get(key):
             self.urls.append(values[key])
+        for attr in ('srcset', 'imagesrcset'):
+            candidates = values.get(attr, '')
+            if candidates and 'data:' not in candidates:
+                self.urls.extend(c.strip().split()[0] for c in candidates.split(',') if c.strip())
 
 missing = Counter()
 documents = list(ROOT.glob('*.html'))

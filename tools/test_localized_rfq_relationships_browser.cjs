@@ -23,6 +23,10 @@ const docGroup='#docs option:checked';
         const ctx=await browser.newContext({locale, viewport:{width,height:900},reducedMotion:'reduce'});
         await ctx.route('**/*',r=>new URL(r.request().url()).origin===origin?r.continue():r.abort());
         const page=await ctx.newPage();
+        const missing=[];
+        page.on('response',res=>{
+          if(res.url().startsWith(origin+'/assets/')&&res.status()>=400) missing.push(res.url());
+        });
         const go=async path=>{
           await page.goto(new URL(path,origin).href);
           const consent=page.locator('[data-analytics-reject]');
@@ -83,6 +87,7 @@ const docGroup='#docs option:checked';
           await page.waitForURL(u=>u.pathname===home[next]);
           assert.equal(new URL(page.url()).search,'');
         }
+        assert.deepEqual(missing, [], `missing assets at ${width} ${locale}`);
         await ctx.close();
         console.log('PASS',width,locale,'feed membership, three translated RFQ intents, no personal data, menu and certificate focus');
       }
