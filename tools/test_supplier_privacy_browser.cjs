@@ -42,6 +42,24 @@ const buyers=['index.html','hu.html','de-at.html'];
    assert.equal(await p.locator('#consentGdpr').getAttribute('required'),'');
    assert.equal(hits.filter(x=>x.path.endsWith('/config')).length,1);
    assert.equal(hits.filter(x=>x.host==='challenges.cloudflare.com').length,1);
+   const funnel=()=>p.evaluate(()=>(window.dataLayer||[]).filter(e=>e[0]==='event'&&['form_start','form_submit_attempt','rfq_submission_acknowledged'].includes(e[1])).map(e=>[e[1],e[2]]));
+   assert.deepEqual(await funnel(),[],path+' refused focus must not start a measured enquiry');
+   await p.locator('[data-cookie-settings]').click();
+   await p.locator('[data-analytics-accept]').click();
+   await p.waitForFunction(()=>window.__rmtAnalyticsConsentGranted===true);
+   assert.deepEqual(await funnel(),[],path+' accepting alone must not start an enquiry');
+   await p.locator('#name').fill('Private Test Name');
+   await p.locator('#email').fill('private-fixture@example.invalid');
+   await p.locator('#company').focus();
+   const dimensions={page_language:path==='index.html'||path===suppliers[0]?'en':path.startsWith('hu')?'hu':'de-at',page_path:'/'+path,form_name:'b2b_inquiry',form_role:isSupplier?'supplier':'buyer'};
+   assert.deepEqual(await funnel(),[['form_start',dimensions]],path+' count exactly the first permitted focus and only allowlisted metadata');
+   const submitAttempt=()=>p.locator('#inquiryForm').evaluate(form=>form.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true})));
+   await submitAttempt(); // unverified fixture: local handler must not send a request
+   assert.deepEqual(await funnel(),[['form_start',dimensions],['form_submit_attempt',dimensions]],path+' an attempt is not a confirmed receipt');
+   await p.locator('[data-cookie-settings]').click();
+   await p.locator('[data-analytics-reject]').click();
+   await submitAttempt();
+   assert.deepEqual(await funnel(),[['form_start',dimensions],['form_submit_attempt',dimensions]],path+' withdrawal blocks further funnel events');
    await ctx.close();passed++;
  }}}
  for(const path of suppliers){
