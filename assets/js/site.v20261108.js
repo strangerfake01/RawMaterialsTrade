@@ -301,10 +301,17 @@ function initLanguagePreference(){
   document.body.appendChild(bar);
 }
 
+function normalizeQuotationProduct(lang, product){
+  return lang==='hu'&&product==='Réz(II)-oxid feed / 1317-38-0'
+    ?'Réz(II)-oxid (takarmányipari alapanyag) / 1317-38-0'
+    :product;
+}
+
 function initInquiryLanguageSwitch(){
   if(!document.getElementById('inquiryFormPanel')||location.hash!=='#contact')return;
   const query=new URLSearchParams(location.search);
-  const product=query.get('product'), docs=(query.get('docs')||'').toLowerCase().trim();
+  const lang=getLang();
+  const product=normalizeQuotationProduct(lang,query.get('product')), docs=(query.get('docs')||'').toLowerCase().trim();
   const intent=/^(quotation|ajánlat|angebot)$/.test(docs)?0:/^(availability|elérhetőség|verfügbarkeit)$/.test(docs)?1:docs==='sds / tds / coa'?2:-1;
   if(!product||intent<0||query.has('type'))return;
   const byLang={
@@ -313,7 +320,6 @@ function initInquiryLanguageSwitch(){
     'de-at':['Angebot','Verfügbarkeit','SDS / TDS / CoA']
   };
   const endpoints={en:'/','hu':'/hu.html','de-at':'/de-at.html'};
-  const lang=getLang();
   const abort=new AbortController();
   const timer=setTimeout(()=>abort.abort(),3500);
   const mapping=fetch('/data/quotation-context.json',{signal:abort.signal})
@@ -466,16 +472,26 @@ function initForm(){
   if(submitButton)submitButton.disabled=true;
   const formPanel=document.getElementById('inquiryFormPanel');
   const formToggle=document.getElementById('inquiryFormToggle');
+  const formLauncher=document.getElementById('inquiryFormLauncher');
   const openForm=({focus=false}={})=>{
     if(formPanel)formPanel.hidden=false;
+    if(formLauncher)formLauncher.hidden=true;
     if(formToggle){formToggle.setAttribute('aria-expanded','true');formToggle.hidden=true;}
     initTurnstile();
     if(focus){const first=form.querySelector('input:not([type="hidden"]):not([tabindex="-1"])');if(first)requestAnimationFrame(()=>first.focus());}
   };
-  if(formToggle)formToggle.addEventListener('click',()=>openForm({focus:true}));
-  if(location.hash==='#contact'||new URLSearchParams(location.search).has('product'))openForm();
-  document.querySelectorAll('a[href="#contact"],a[href$="#contact"]').forEach(link=>link.addEventListener('click',()=>openForm()));
-  if(!formPanel&&!formToggle)initTurnstile();
+  if(formToggle){
+    if(formLauncher)formLauncher.hidden=false;
+    formToggle.hidden=false;
+    formToggle.addEventListener('click',()=>openForm({focus:true}));
+  }
+  const supplierForm=!!form.closest('#supplier-contact');
+  if(supplierForm){
+    document.querySelectorAll('a[href="#supplier-contact"]').forEach(link=>link.addEventListener('click',()=>openForm({focus:true})));
+  }else{
+    if(location.hash==='#contact'||new URLSearchParams(location.search).has('product'))openForm();
+    document.querySelectorAll('a[href="#contact"],a[href$="#contact"]').forEach(link=>link.addEventListener('click',()=>openForm()));
+  }
 
   form.addEventListener('submit',async e=>{
     e.preventDefault();
@@ -514,14 +530,14 @@ function initForm(){
 
 function initQueryPrefill(){
   const params=new URLSearchParams(window.location.search);
-  const p=params.get('product')||'';
+  const lang=getLang();
+  const p=normalizeQuotationProduct(lang,params.get('product')||'');
   const d=params.get('docs')||'';
   const type=params.get('type')||'';
   if(!p&&!d&&!type)return;
   const product=document.getElementById('product');
   const docs=document.getElementById('docs');
   const msg=document.getElementById('message');
-  const lang=getLang();
   if(product&&p) product.value=p;
   if(docs&&d) setDocsValue(docs,d);
   const requestType=document.getElementById('requestType');

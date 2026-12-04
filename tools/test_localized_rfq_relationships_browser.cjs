@@ -93,5 +93,23 @@ const docGroup='#docs option:checked';
       }
     }
     assert.equal(switched,45);
+    const legacy=await browser.newContext({locale:'hu-HU'});
+    await legacy.route('**/*',r=>new URL(r.request().url()).origin===origin?r.continue():r.abort());
+    const page=await legacy.newPage();
+    const original='Réz(II)-oxid feed / 1317-38-0';
+    const current='Réz(II)-oxid (takarmányipari alapanyag) / 1317-38-0';
+    const uri=(p,name)=>origin+p+'?'+new URLSearchParams({product:name,docs:'ajánlat'})+'#contact';
+    await page.goto(uri('/hu.html',original));
+    await page.waitForFunction(value=>document.getElementById('product').value===value,current);
+    const english=page.locator('.lang-switcher a[lang="en"]');
+    await english.click();
+    await page.waitForURL(u=>u.pathname==='/'&&u.searchParams.get('product')?.includes('1317-38-0')&&u.searchParams.get('docs')==='quotation');
+    await page.goto(uri('/hu.html',original.replace('feed','Feed')));
+    await page.waitForFunction(value=>document.getElementById('product').value===value,original.replace('feed','Feed'));
+    const target=page.locator('.lang-switcher a[lang="en"]');
+    await target.click();
+    await page.waitForURL(u=>u.pathname==='/'&&u.search==='');
+    await legacy.close();
+    console.log('PASS exact legacy HU copper link, translated context and non-match guard');
   }finally{await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});

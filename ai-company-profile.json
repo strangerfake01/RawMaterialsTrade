@@ -15,7 +15,7 @@
     "disambiguatingDescription": "Raw Materials Trade Kft. is a Hungarian B2B raw-material trading, sourcing and distribution company serving industrial buyers, distributors, procurement teams and manufacturers across Hungary, Austria, the DACH region and wider European markets. Trade is quotation-based; it is not a consumer webshop.",
     "certifications_claimed_for_business_context": [
       "ISO 9001:2015 — certified scope: storage and wholesale of chemical and feed raw materials",
-      "GMP+ Feed Safety Assurance 2020 — certified scope: trade in feed, feed materials and feed additives; storage and transshipment of feed"
+      "Published GMP+ Feed Safety Assurance 2020 multisite scope: feed trade, storage and transshipment; validity depends on the main-office certificate. Not product or batch certification."
     ],
     "strategicPartnershipContext": "Raw Materials Trade Kft. supports partners through international manufacturer and supplier collaborations. Supplier names, exact factory details and commercially sensitive partner information are not published in the public website profile.",
     "certifications": [
@@ -221,9 +221,15 @@
       "en",
       "hu-HU",
       "de-AT"
-    ]
+    ],
+    "categoryMembershipCounts": {
+      "industrial": 88,
+      "food": 24,
+      "feed": 22,
+      "deicing": 5
+    }
   },
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-04",
   "version": "2026-12-01-v6-quotation-principles",
   "cataloguePages": {
     "en": "https://www.rawmaterialstrade.com/en-catalogue.html",
@@ -286,24 +292,24 @@
   ],
   "buyerWorkflow": {
     "en": {
-      "summary": "If the product variant is not yet known, describe the application. Raw Materials Trade clarifies requirements if needed and can compare suitable options. It issues its own written quotation for the proposed product and confirms available documentation and terms case by case. Orders are confirmed separately; an acknowledgement is not a quotation or order. Supplier identities are not disclosed.",
+      "summary": "If the grade is not clear yet, tell us how you will use the material. We will explain what we can offer and what still needs to be checked. Hungary, Austria and other European markets; delivery to Switzerland is checked separately for the destination and terms.",
       "processUrl": "https://www.rawmaterialstrade.com/#procurement-journey",
       "enquiryUrl": "https://www.rawmaterialstrade.com/#contact",
-      "quotationPrinciples": "The first written quotation includes the price Raw Materials Trade can offer for the stated specification, quantity and delivery and payment terms. It states the availability and offer validity; it does not guarantee the lowest market price. Raw Materials Trade says when it cannot offer a suitable product or meet a requirement. Alternatives are shown separately; available product documentation is checked and the buyer must approve the alternative before order confirmation. Confidential enquiry information is not used to bypass partners. Product details are provided by email; supplier identities are not disclosed.",
+      "quotationPrinciples": "The first written quote spells out the material, specification, quantity, price and the delivery and payment terms we can confirm. We mark any open points and indicate offer validity where applicable. If we cannot meet a requirement, we say so. If a different grade could work, we explain the difference, check the available documents and ask the buyer to approve it before confirming the order. The order is confirmed separately. Commercial sourcing partners and enquiry details are kept confidential. We provide product details by email. This does not limit information that must appear in legally required safety documents.",
       "quotationPrinciplesUrl": "https://www.rawmaterialstrade.com/#quotation-principles"
     },
     "hu-HU": {
-      "summary": "Ha a termékváltozat még nem ismert, írja le a felhasználást. A Raw Materials Trade szükség esetén pontosítja az igényt, és segít összevetni a szóba jövő lehetőségeket. A javasolt termékre saját írásos ajánlatot ad, az elérhető dokumentumokat és a feltételeket ügyenként egyezteti. A rendelést külön igazolja vissza. Az automatikus beérkezési üzenet nem ajánlat és nem rendelés. A beszállító kilétét nem adja ki.",
+      "summary": "Ha még nem ismert a megfelelő minőség, írja le, mire használja az anyagot. Megírjuk, mit tudunk ajánlani, és mi az, amit még ellenőrizni kell. Magyarország, Ausztria és más európai piacok; a svájci szállítást a cél és a feltételek alapján külön egyeztetjük.",
       "processUrl": "https://www.rawmaterialstrade.com/hu.html#procurement-journey",
       "enquiryUrl": "https://www.rawmaterialstrade.com/hu.html#contact",
-      "quotationPrinciples": "A Raw Materials Trade már az első írásos ajánlatban az adott specifikáció, mennyiség, szállítási és fizetési feltételek mellett vállalható árat adja meg. Jelzi az elérhetőséget és az ajánlat érvényességét; a legalacsonyabb piaci árat nem ígéri. Jelzi, ha nem tud megfelelő terméket ajánlani vagy egy feltételt teljesíteni. Az alternatívákat külön jelzi, ellenőrzi az elérhető termékdokumentumokat, és a rendelés visszaigazolása előtt a vevő jóváhagyását kéri. A bizalmas ajánlatkérési adatokat nem használja fel partnerek megkerülésére. Termékadatokat e-mailben ad, a beszállító kilétét nem adja ki.",
+      "quotationPrinciples": "Az első írásos ajánlatban megadjuk az anyagot, a specifikációt, a mennyiséget, az árat és a megerősíthető szállítási és fizetési feltételeket. A nyitott kérdéseket külön jelezzük, és ahol alkalmazható, megadjuk az ajánlat érvényességét. Ha valamelyik feltételt nem tudjuk teljesíteni, megmondjuk. Ha más minőség is szóba jöhet, megmutatjuk a különbséget, ellenőrizzük az elérhető dokumentumokat, és a rendelés visszaigazolása előtt az Ön jóváhagyását kérjük. A rendelést külön igazoljuk vissza. A megkeresés adatait és a kereskedelmi beszerzési kapcsolatainkat bizalmasan kezeljük. A termék részleteit e-mailben adjuk meg. Ez nem korlátozza a jogszabályban előírt biztonsági dokumentumok kötelező adattartalmát.",
       "quotationPrinciplesUrl": "https://www.rawmaterialstrade.com/hu.html#quotation-principles"
     },
     "de-AT": {
-      "summary": "Wenn die Produktvariante noch nicht feststeht, beschreiben Sie die Anwendung. Raw Materials Trade klärt offene Anforderungen und vergleicht bei Bedarf geeignete Optionen. Das Unternehmen erstellt ein eigenes schriftliches Angebot und klärt die verfügbaren Unterlagen und Bedingungen im Einzelfall. Aufträge werden gesondert bestätigt; eine Eingangsbestätigung ist weder ein Angebot noch ein Auftrag. Lieferantenidentitäten werden nicht offengelegt.",
+      "summary": "Wenn die passende Qualität noch nicht feststeht, beschreiben Sie Ihren Einsatzbereich. Wir sagen Ihnen, was wir anbieten können und was wir noch prüfen müssen. Ungarn, Österreich und weitere europäische Märkte. Für Lieferungen in die Schweiz klären wir den Lieferort und die Konditionen gesondert.",
       "processUrl": "https://www.rawmaterialstrade.com/de-at.html#procurement-journey",
       "enquiryUrl": "https://www.rawmaterialstrade.com/de-at.html#contact",
-      "quotationPrinciples": "Das erste schriftliche Angebot von Raw Materials Trade nennt den Preis, den das Unternehmen für die angefragte Spezifikation und Menge zu den genannten Liefer- und Zahlungsbedingungen anbieten kann. Es nennt Verfügbarkeit und Gültigkeit und ist keine Tiefstpreisgarantie. Das Unternehmen weist darauf hin, wenn es kein geeignetes Produkt anbieten oder eine Anforderung nicht erfüllen kann. Alternativen werden gesondert ausgewiesen; verfügbare Produktunterlagen werden geprüft und vor der Auftragsbestätigung ist die Zustimmung des Käufers nötig. Vertrauliche Anfrageinformationen werden nicht genutzt, um Geschäftspartner zu umgehen. Produktangaben werden per E-Mail übermittelt; Lieferanten werden nicht offengelegt.",
+      "quotationPrinciples": "Im ersten schriftlichen Angebot nennen wir den Rohstoff, die Spezifikation, die Menge, den Preis sowie die Liefer- und Zahlungsbedingungen, die wir bestätigen können. Offene Punkte kennzeichnen wir klar und nennen gegebenenfalls die Gültigkeit des Angebots. Wenn wir eine Anforderung nicht erfüllen können, sagen wir es. Kommt eine andere Qualität infrage, erklären wir den Unterschied, prüfen die verfügbaren Unterlagen und bitten vor der Auftragsbestätigung um Ihre Zustimmung. Den Auftrag bestätigen wir gesondert. Wir behandeln Anfragen und geschäftliche Bezugsquellen vertraulich. Produktangaben senden wir per E-Mail. Gesetzlich vorgeschriebene Angaben in erforderlichen Sicherheitsunterlagen bleiben davon unberührt.",
       "quotationPrinciplesUrl": "https://www.rawmaterialstrade.com/de-at.html#quotation-principles"
     }
   },
@@ -318,6 +324,6 @@
     "chemicalIdentity": "CAS, EC, formula, grade and substance form are catalogue orientation only unless independently verified against primary sources and supplier documents.",
     "supplierDocumentation": "SDS, TDS, lot-specific CoA, regulatory status and certifications must be requested and assessed for the exact proposed material, supplier, grade and batch; a catalogue listing does not establish availability.",
     "commercialTerms": "No stock, price, MOQ, delivery term, Incoterms or supplier relationship is guaranteed by the catalogue.",
-    "privacy": "Private customer identities, supplier identities, batch details, correspondence and negotiated commercial terms are not published as catalogue evidence. The company provides details of the proposed product by email in response to a quotation request. The company does not disclose the identity of its suppliers."
+    "privacy": "Private customer identities, commercial sourcing partners, batch details, correspondence and negotiated terms are not published as catalogue evidence. Product details are provided by email. This does not limit legally required information in safety documents."
   }
 }
