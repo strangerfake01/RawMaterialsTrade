@@ -9,6 +9,7 @@ on:
       - "assets/js/**"
       - "tools/test_responsive_route_browser.cjs"
       - "tools/test_cookie_consent_browser.cjs"
+      - "tools/test_priority_rfq_browser.cjs"
       - ".github/workflows/responsive-browser.yml"
   workflow_dispatch:
 
@@ -36,3 +37,6 @@ jobs:
         run: node tools/test_responsive_route_browser.cjs
       - name: Test localized analytics consent, withdrawal and cross-tab synchronization
         run: node tools/test_cookie_consent_browser.cjs
+
+      - name: Test targeted product enquiry prefill and verified submission events
+        run: node tools/test_priority_rfq_browser.cjs

@@ -39,9 +39,10 @@ for product in products:
         links = [urlsplit(unescape(href)) for href in re.findall(r'href="([^"]+)"', buyer)]
         localized = [u for u in links if not u.scheme and not u.netloc
                      and u.path.lstrip('/') == home.path.lstrip('/') and u.fragment == home.fragment]
-        if slug == 'glicerin-99-5-food':
+        if slug in ('glicerin-99-5-food', 'karbamid-ipari-kezeletlen-industrial'):
+            cas = {'glicerin-99-5-food': '56-81-5', 'karbamid-ipari-kezeletlen-industrial': '57-13-6'}[slug]
             localized = [u for u in localized if len(parse_qs(u.query).get('product', [])) == 1
-                         and '56-81-5' in parse_qs(u.query)['product'][0]
+                         and cas in parse_qs(u.query)['product'][0]
                          and parse_qs(u.query).get('docs') == [{'en': 'quotation', 'hu': 'ajánlat', 'de': 'Angebot'}[lang]]]
         if not localized:
             errors.append(f"{path.name}: missing buyer contact path")
@@ -51,6 +52,40 @@ for product in products:
             errors.append(f"{path.name}: missing material enquiry guidance")
         if not re.search(r'\b(?:SDS|TDS|CoA)\b', section):
             errors.append(f"{path.name}: missing document requirements")
+# Catalogue cards and exported product data must present the same food-salt identity.
+salt = next(p for p in products if p["id"] == "etkezesi-so-food")
+catalogues = {
+    "en": ("en-catalogue.html", "en-food-raw-materials.html"),
+    "hu": ("hu-termekkatalogus.html", "hu-elelmiszeripari-alapanyagok.html"),
+    "de": ("de-at-produktkatalog.html", "de-at-lebensmittelrohstoffe.html"),
+}
+feed_catalogues = {
+    "en": ("en-feed-raw-materials.html", "GMP+ scope"),
+    "hu": ("hu-takarmanyipari-alapanyagok.html", "GMP+ hatókört"),
+    "de": ("de-at-futtermittelrohstoffe.html", "GMP+-Geltungsbereich"),
+}
+
+def product_card(file, route_name):
+    text = (root / file).read_text(encoding="utf-8")
+    return next((unescape(card) for card in re.findall(r'<article\b[^>]*>.*?</article>', text, re.S)
+                 if f'href="{route_name}"' in card), "")
+
+for lang, pages in catalogues.items():
+    prefix = prefixes[lang]
+    payload = json.loads((root / f"products-{prefix[:-1]}.json").read_text(encoding="utf-8"))
+    salt_export = next(p for p in payload["products"] if p["id"] == salt["id"])
+    if salt_export["description"] != salt[f"short_description_{lang}"] or salt_export["applications"] != salt[f"applications_{lang}"]:
+        errors.append(f"{lang}: food salt export does not match canonical catalogue")
+    for page in pages:
+        card = product_card(page, prefix + salt["id"] + ".html")
+        if salt[f"short_description_{lang}"] not in card or re.search(r'de-icing|road salt|water soften|Streusalz|Enteisung|Wasserenthärt|útszór|síkosság', card, re.I):
+            errors.append(f"{page}: food salt card has incorrect description or search metadata")
+    page, qualifier = feed_catalogues[lang]
+    card = product_card(page, prefix + "magnezium-szulfat-industrial.html")
+    if qualifier not in card or re.search(r'variants available|pharmaceutical|Abführmittel|hashajtó', card, re.I):
+        errors.append(f"{page}: magnesium sulphate feed card lacks a qualified feed context")
+
+
 print(f"Procurement pathways checked: {len(products)} families x {len(prefixes)} languages = {len(products)*len(prefixes)} pages")
 for err in errors[:80]:
     print("ERROR:", err)

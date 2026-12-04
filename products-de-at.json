@@ -1473,15 +1473,14 @@
         "Streusalz (Natriumchlorid)",
         "Road Salt (Sodium Chloride)"
       ],
-      "description": "Streusalz (Natriumchlorid) — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Enteisung, Regeneration von Wasserenthärtern (Tablettensalz), industrielle Prozesswasserbehandlung. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
+      "description": "Natriumchlorid in Lebensmittelqualität für Lebensmittelverarbeitung, Würzung und Konservierung. Die genaue Spezifikation, Verpackung und Lieferantendokumentation werden für jedes Angebot bestätigt.",
       "categories": [
         "Lebensmittelrohstoffe"
       ],
       "applications": [
-        "Enteisung",
-        "Regeneration von Wasserenthärtern (Tablettensalz)",
-        "industrielle Prozesswasserbehandlung",
-        "Lebensmittelqualität (Vakuumsalz)"
+        "Lebensmittelverarbeitung und Würzung",
+        "Konservierung von Lebensmitteln",
+        "weitere Lebensmittelanwendungen nach Bestätigung von Qualität und Lieferantendokumentation"
       ],
       "identity": {
         "CAS": [
@@ -2855,7 +2854,7 @@
         "Magnesium Sulphate",
         "Magnézium-szulfát"
       ],
-      "description": "Magnesiumsulfat — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: feed mineral supplement, Magnesiumdünger in der Landwirtschaft, Prozesswassersteuerung. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
+      "description": "Wasserlösliche Magnesium- und Sulfatquelle. Hydratform, genaue Qualität und dokumentierte Eignung werden für die vorgesehene Anwendung bestätigt.",
       "categories": [
         "Industriechemikalien",
         "Futtermittelzusatzstoffe und Futtermittelrohstoffe",

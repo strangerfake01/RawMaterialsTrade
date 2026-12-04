@@ -1474,15 +1474,14 @@
         "Road Salt (Sodium Chloride)",
         "Streusalz (Natriumchlorid)"
       ],
-      "description": "Sodium chloride in various grades for road de-icing, water softening and industrial applications.",
+      "description": "Food-grade sodium chloride for food processing, seasoning and preservation. Exact specification, packaging and supplier documentation are confirmed for each quotation.",
       "categories": [
         "Food Industry Raw Materials"
       ],
       "applications": [
-        "road de-icing",
-        "water softener regeneration (tablet salt)",
-        "industrial process water treatment",
-        "food grade (vacuum salt)"
+        "food processing and seasoning",
+        "food preservation",
+        "other food applications subject to confirmed grade and supplier documentation"
       ],
       "identity": {
         "CAS": [
@@ -2856,7 +2855,7 @@
         "Magnézium-szulfát",
         "Magnesiumsulfat"
       ],
-      "description": "Versatile magnesium salt. The heptahydrate (Epsom salt) is used medicinally and in agriculture. Feed and food grade variants available.",
+      "description": "Water-soluble magnesium and sulphate source. The hydrate form, exact grade and documented suitability are confirmed for the intended application.",
       "categories": [
         "Industrial Chemicals",
         "Feed Additives & Feed Raw Materials",
