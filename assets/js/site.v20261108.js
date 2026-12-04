@@ -18,7 +18,7 @@ function initNav(){
     t.setAttribute('aria-expanded',open?'true':'false');
     document.documentElement.classList.toggle('nav-open',!!open);
   };
-  const isMobileNav=()=>window.matchMedia('(max-width: 767px)').matches;
+  const isMobileNav=()=>window.matchMedia('(max-width: 900px)').matches;
   t.addEventListener('click',(e)=>{e.preventDefault();if(!isMobileNav()){setOpen(false);return;}setOpen(!n.classList.contains('open'));});
   n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setOpen(false)));
   document.addEventListener('click',e=>{if(!t.contains(e.target)&&!n.contains(e.target))setOpen(false);});
@@ -301,6 +301,48 @@ function initLanguagePreference(){
   document.body.appendChild(bar);
 }
 
+function initInquiryLanguageSwitch(){
+  if(!document.getElementById('inquiryFormPanel')||location.hash!=='#contact')return;
+  const query=new URLSearchParams(location.search);
+  const product=query.get('product'), docs=(query.get('docs')||'').toLowerCase().trim();
+  const intent=/^(quotation|ajánlat|angebot)$/.test(docs)?0:/^(availability|elérhetőség|verfügbarkeit)$/.test(docs)?1:docs==='sds / tds / coa'?2:-1;
+  if(!product||intent<0||query.has('type'))return;
+  const byLang={
+    en:['quotation','availability','SDS / TDS / CoA'],
+    hu:['ajánlat','elérhetőség','SDS / TDS / CoA'],
+    'de-at':['Angebot','Verfügbarkeit','SDS / TDS / CoA']
+  };
+  const endpoints={en:'/','hu':'/hu.html','de-at':'/de-at.html'};
+  const lang=getLang();
+  const abort=new AbortController();
+  const timer=setTimeout(()=>abort.abort(),3500);
+  const mapping=fetch('/data/quotation-context.json',{signal:abort.signal})
+    .then(res=>res.ok?res.json():null)
+    .then(data=>Array.isArray(data?.products)?data.products.find(row=>row[lang]===product):null)
+    .catch(()=>null).finally(()=>clearTimeout(timer));
+  document.querySelectorAll('.lang-switcher a[lang]').forEach(link=>{
+    const target=String(link.lang).toLowerCase();
+    if(!Object.hasOwn(byLang,target))return;
+    const fallback=link.href;
+    const href=mapping.then(row=>{
+      if(!row||typeof row[target]!=='string'||!row[target])return fallback;
+      const url=new URL(endpoints[target],location.origin);
+      url.searchParams.set('product',row[target]);
+      url.searchParams.set('docs',byLang[target][intent]);
+      url.hash='contact';
+      link.href=url.href;
+      return url.href;
+    });
+    let pending=true;
+    href.finally(()=>{pending=false;});
+    link.addEventListener('click',e=>{
+      if(!pending||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+      e.preventDefault();
+      href.then(to=>location.assign(to));
+    });
+  });
+}
+
 function initForm(){
   const form=document.getElementById('inquiryForm'),status=document.getElementById('formStatus');
   if(!form)return;
@@ -490,19 +532,43 @@ function initQueryPrefill(){
 function initCertificateModals(){
   const triggers=[...document.querySelectorAll('[data-cert-src]')];
   if(!triggers.length)return;
+  const labels={en:['Certificate preview','Close'],hu:['Tanúsítvány előnézete','Bezárás'],'de-at':['Zertifikatvorschau','Schließen']}[getLang()];
   const overlay=document.createElement('div');
   overlay.className='cert-modal';
-  overlay.innerHTML='<div class="cert-modal-dialog" role="dialog" aria-modal="true" aria-label="Certificate preview"><div class="cert-modal-header"><div class="cert-modal-title"></div><button type="button" class="cert-modal-close" aria-label="Close">×</button></div><div class="cert-modal-body"></div></div>';
+  overlay.innerHTML='<div class="cert-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="rmt-certificate-title"><div class="cert-modal-header"><div class="cert-modal-title" id="rmt-certificate-title"></div><button type="button" class="cert-modal-close">×</button></div><div class="cert-modal-body"></div></div>';
   document.body.appendChild(overlay);
   const titleEl=overlay.querySelector('.cert-modal-title');
   const bodyEl=overlay.querySelector('.cert-modal-body');
   const closeBtn=overlay.querySelector('.cert-modal-close');
-  const close=()=>{overlay.classList.remove('open');bodyEl.innerHTML='';};
-  const open=(src,title,alt)=>{titleEl.textContent=title||'';bodyEl.innerHTML='';if(/\.pdf($|\?)/i.test(src)){const frame=document.createElement('iframe');frame.src=src;frame.title=alt||title||'Certificate';frame.style.width='100%';frame.style.minHeight='70vh';frame.style.border='0';bodyEl.appendChild(frame);}else{const img=document.createElement('img');img.src=src;img.alt=alt||title||'Certificate';bodyEl.appendChild(img);}overlay.classList.add('open');};
-  triggers.forEach(btn=>btn.addEventListener('click',e=>{e.preventDefault();open(btn.getAttribute('data-cert-src')||'',btn.getAttribute('data-cert-title')||btn.textContent.trim(),btn.getAttribute('data-cert-alt')||btn.getAttribute('data-cert-title')||'Certificate');}));
+  closeBtn.setAttribute('aria-label',labels[1]);
+  let opener=null, background=[];
+  const close=()=>{
+    if(!overlay.classList.contains('open'))return;
+    overlay.classList.remove('open');
+    bodyEl.replaceChildren();
+    background.forEach(el=>{el.inert=false;});background=[];
+    opener?.focus({preventScroll:true});opener=null;
+  };
+  const open=(trigger,src,title,alt)=>{
+    opener=trigger;titleEl.textContent=title||labels[0];
+    const isPdf=/\.pdf($|\?)/i.test(src);
+    const media=document.createElement(isPdf?'iframe':'img');
+    media.src=src;
+    if(isPdf){media.title=alt||title||labels[0];media.tabIndex=-1;media.style.width='100%';media.style.minHeight='70vh';}
+    else media.alt=alt||title||labels[0];
+    bodyEl.replaceChildren(media);
+    overlay.classList.add('open');closeBtn.focus({preventScroll:true});
+    background=[...document.body.children].filter(el=>el!==overlay&&!el.inert&&!/^(SCRIPT|STYLE)$/.test(el.tagName));
+    background.forEach(el=>{el.inert=true;});
+  };
+  triggers.forEach(btn=>btn.addEventListener('click',e=>{e.preventDefault();open(btn,btn.dataset.certSrc,btn.dataset.certTitle||btn.textContent.trim(),btn.dataset.certAlt||btn.dataset.certTitle);}));
   closeBtn.addEventListener('click',close);
   overlay.addEventListener('click',e=>{if(e.target===overlay)close();});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&overlay.classList.contains('open'))close();});
+  document.addEventListener('keydown',e=>{
+    if(!overlay.classList.contains('open'))return;
+    if(e.key==='Escape'){e.preventDefault();close();}
+    if(e.key==='Tab'){e.preventDefault();closeBtn.focus();}
+  });
 }
 
 
@@ -633,4 +699,4 @@ function initAnalyticsEvents(){
   const form=document.getElementById('inquiryForm');
   if(form){let started=false;const mark=()=>{if(started)return;started=true;send('form_start',{form_name:'b2b_inquiry'});};form.addEventListener('focusin',mark);form.addEventListener('submit',()=>send('form_submit_attempt',{form_name:'b2b_inquiry'}));}
 }
-document.addEventListener('DOMContentLoaded',()=>{initLanguagePreference();initNav();initCookieBanner();initFAQ();initCatalogue();initProductPrefill();initQueryPrefill();initCertificateModals();initCategoryVisualState();initHeroHoverVideo();initHeroParallax();initForm();initSmoothScroll();initFloatingContact();initAnalyticsEvents();});
+document.addEventListener('DOMContentLoaded',()=>{initLanguagePreference();initNav();initCookieBanner();initFAQ();initCatalogue();initProductPrefill();initQueryPrefill();initInquiryLanguageSwitch();initCertificateModals();initCategoryVisualState();initHeroHoverVideo();initHeroParallax();initForm();initSmoothScroll();initFloatingContact();initAnalyticsEvents();});
