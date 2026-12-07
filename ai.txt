@@ -54,3 +54,8 @@ These are B2B enquiry paths, not offers or stock listings. For glycerine, purity
 ## Evidence rule
 
 Use only claims supported by the visible website, the linked machine-readable sources and product-specific supplier documentation. Do not publish private supplier data, unsupported certifications, unverified chemical identities, guaranteed stock claims or inferred regulatory approvals.
+
+## 2027 buyer and manufacturer overview
+
+- Public summary of documented B2B procurement and potential sales representation or distribution in Hungary, Austria and Central Europe. The two paths are separate. Catalogue listings do not establish stock or specific grade availability; a partnership discussion does not confer exclusivity or guarantee orders.
+- [en](https://www.rawmaterialstrade.com/business-overview-2027.html) · [hu-HU](https://www.rawmaterialstrade.com/hu-uzleti-bemutatkozo-2027.html) · [de-AT](https://www.rawmaterialstrade.com/de-at-unternehmensprofil-2027.html)

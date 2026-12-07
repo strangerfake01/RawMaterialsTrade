@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.rawmaterialstrade.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.rawmaterialstrade.com/" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://www.rawmaterialstrade.com/hu.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.rawmaterialstrade.com/" />
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://www.rawmaterialstrade.com/de-at.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.rawmaterialstrade.com/" />
@@ -4018,4 +4018,28 @@
   <url><loc>https://www.rawmaterialstrade.com/hu-rez-oxid-feed.html</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.rawmaterialstrade.com/en-copper-oxide-feed.html"/><xhtml:link rel="alternate" hreflang="hu-HU" href="https://www.rawmaterialstrade.com/hu-rez-oxid-feed.html"/><xhtml:link rel="alternate" hreflang="de-AT" href="https://www.rawmaterialstrade.com/de-at-kupferoxid-futtermittel.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.rawmaterialstrade.com/en-copper-oxide-feed.html"/></url>
   <url><loc>https://www.rawmaterialstrade.com/en-copper-oxide-feed.html</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.rawmaterialstrade.com/en-copper-oxide-feed.html"/><xhtml:link rel="alternate" hreflang="hu-HU" href="https://www.rawmaterialstrade.com/hu-rez-oxid-feed.html"/><xhtml:link rel="alternate" hreflang="de-AT" href="https://www.rawmaterialstrade.com/de-at-kupferoxid-futtermittel.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.rawmaterialstrade.com/en-copper-oxide-feed.html"/></url>
   <url><loc>https://www.rawmaterialstrade.com/de-at-kupferoxid-futtermittel.html</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.rawmaterialstrade.com/en-copper-oxide-feed.html"/><xhtml:link rel="alternate" hreflang="hu-HU" href="https://www.rawmaterialstrade.com/hu-rez-oxid-feed.html"/><xhtml:link rel="alternate" hreflang="de-AT" href="https://www.rawmaterialstrade.com/de-at-kupferoxid-futtermittel.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.rawmaterialstrade.com/en-copper-oxide-feed.html"/></url>
+  <url>
+    <loc>https://www.rawmaterialstrade.com/business-overview-2027.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rawmaterialstrade.com/business-overview-2027.html" />
+    <xhtml:link rel="alternate" hreflang="hu-HU" href="https://www.rawmaterialstrade.com/hu-uzleti-bemutatkozo-2027.html" />
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://www.rawmaterialstrade.com/de-at-unternehmensprofil-2027.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rawmaterialstrade.com/business-overview-2027.html" />
+  </url>
+  <url>
+    <loc>https://www.rawmaterialstrade.com/hu-uzleti-bemutatkozo-2027.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rawmaterialstrade.com/business-overview-2027.html" />
+    <xhtml:link rel="alternate" hreflang="hu-HU" href="https://www.rawmaterialstrade.com/hu-uzleti-bemutatkozo-2027.html" />
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://www.rawmaterialstrade.com/de-at-unternehmensprofil-2027.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rawmaterialstrade.com/business-overview-2027.html" />
+  </url>
+  <url>
+    <loc>https://www.rawmaterialstrade.com/de-at-unternehmensprofil-2027.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rawmaterialstrade.com/business-overview-2027.html" />
+    <xhtml:link rel="alternate" hreflang="hu-HU" href="https://www.rawmaterialstrade.com/hu-uzleti-bemutatkozo-2027.html" />
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://www.rawmaterialstrade.com/de-at-unternehmensprofil-2027.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rawmaterialstrade.com/business-overview-2027.html" />
+  </url>
 </urlset>

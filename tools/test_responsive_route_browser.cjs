@@ -27,6 +27,7 @@ const priority = new Set([
   '/sales-representation-distribution-partner-central-europe.html',
   '/hu-ertekesitesi-kepviselet-disztribucios-partner.html',
   '/de-at-vertriebspartner-distribution-chemierohstoffe.html',
+  '/business-overview-2027.html', '/hu-uzleti-bemutatkozo-2027.html', '/de-at-unternehmensprofil-2027.html',
   '/ai-trust-center.html', '/hu-ai-bizalmi-kozpont.html', '/de-at-ai-vertrauenszentrum.html'
 ]);
 

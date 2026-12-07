@@ -30,6 +30,8 @@ jobs:
         run: python3 tools/audit_static_assets.py
       - name: Validate sitemap, canonicals, hreflang, JSON-LD and product content
         run: python3 tools/audit_release_contract.py
+      - name: Check public 2027 overview audience routes
+        run: python3 tools/audit_business_overview_2027.py
       - name: Ensure EN HU DE homepage product count matches the canonical product catalogue
         run: python3 tools/audit_homepage_catalogue_count.py
       - name: Reject unverified chemical identity source claims
