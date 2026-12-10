@@ -62,6 +62,33 @@ const buyers=['index.html','hu.html','de-at.html'];
    assert.deepEqual(await funnel(),[['form_start',dimensions],['form_submit_attempt',dimensions]],path+' withdrawal blocks further funnel events');
    await ctx.close();passed++;
  }}}
+ // The prominent manufacturer CTAs must use the dedicated form, not the home page.
+ for(const path of suppliers){
+ for(const width of [390,1440]){
+ for(const selector of ['main .hero a.btn-primary','main .dach-section a.btn-ghost']){
+   const ctx=await browser.newContext({viewport:{width,height:900}});
+   await ctx.route('**/*',r=>{
+     const req=r.request(), u=new URL(req.url());
+     if(req.method()!=='GET') return r.abort();
+     if(u.origin===origin) return r.continue();
+     if(u.pathname.endsWith('/config')) return r.fulfill({status:200,headers:{'access-control-allow-origin':origin},json:{ok:true,siteKey:'fake-test-key',action:'contact_form'}});
+     if(u.hostname==='challenges.cloudflare.com') return r.fulfill({status:200,contentType:'application/javascript',body:'window.turnstile={render:()=>1,reset:()=>{}}'});
+     return r.abort();
+   });
+   const p=await ctx.newPage();
+   await p.goto(origin+'/'+path);
+   const reject=p.locator('[data-analytics-reject]'); if(await reject.isVisible())await reject.click();
+   const cta=p.locator(selector), panel=p.locator('#inquiryFormPanel');
+   assert.equal(await panel.isVisible(),false,path+' form starts collapsed');
+   assert.equal(await cta.getAttribute('href'),'#supplier-contact',path+' CTA must stay on the manufacturer page');
+   if(width===390){await cta.focus();await cta.press('Enter');}
+   else await cta.click();
+   await panel.waitFor({state:'visible'});
+   await p.waitForFunction(()=>document.activeElement?.id==='name');
+   assert.equal(new URL(p.url()).pathname,'/'+path,path+' preserved producer route');
+   assert.equal(await p.locator('input[name="request_type"]').inputValue(),'supplier_partnership');
+   await ctx.close();passed++;
+ }}}
  for(const path of suppliers){
   const ctx=await browser.newContext({javaScriptEnabled:false});
   await ctx.route('**/*',r=>new URL(r.request().url()).origin===origin?r.continue():r.abort());
