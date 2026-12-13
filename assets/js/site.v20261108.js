@@ -80,43 +80,67 @@ function initCatalogue(){
   const casPattern=/\b[0-9]{2,7}-[0-9]{2}-[0-9]\b/g;
   const exactCAS=raw=>String(raw||'').trim().match(/^(?:CAS(?:\s*(?:No\.?|Nr\.?))?\s*:?\s*)?([0-9]{2,7})\s*[-–—−]\s*([0-9]{2})\s*[-–—−]\s*([0-9])$/i)?.slice(1).join('-')||'';
   const inCategory=card=>filter==='all'||(card.dataset.categories||'').split(/\s+/).includes(filter);
-  function productInfo(card){
+  // Keep exact numeric specifications separate from words and typo matching.
+  // A bare decimal (e.g. "glycerin 99.5") can match an explicitly stated
+  // percentage or a decimal without a unit, never an explicitly different unit.
+  const specPattern=()=>/(?<![\p{L}\p{N}.,-])(\d+(?:[.,]\d+)?)(?:\s*(%|(?:mm|cm|g\s*\/\s*l|mg\s*\/\s*l|kg|ppm)(?![\p{L}\p{N}]))|(?![\p{L}\p{N}-]|[.,]\d))/giu;
+  function splitSpecs(value){
+    const specs=[];
+    const words=String(value||'').replace(specPattern(),(original,number,unit)=>{
+      if(!unit&&!/[.,]/.test(number))return original;
+      const [whole,fraction='']=number.replace(',','.').split('.');
+      const digits=fraction.replace(/0+$/,'');
+      const value=whole.replace(/^0+(?=\d)/,'')+(digits?'.'+digits:'');
+      specs.push({number:value,unit:(unit||'').toLowerCase().replace(/\s/g,'')});
+      return ' ';
+    });
+    return {words:normalize(words),specs};
+  }
+  function nameTerms(words){
+    return words.split(' ').filter(Boolean).map(word=>
+      /^(?:glycerine?|glycerol|glicerin|glyzerin)$/.test(word)?'glycerol':word);
+  }
+  function queryInfo(raw){
+    const {words,specs}=splitSpecs(raw);
+    return {cas:exactCAS(raw),words,terms:nameTerms(words),specs};
+  }
+  function productInfo(card,index){
     const title=titleOf(card);
-    return {card,title,href:hrefOf(card),hay:normalize(`${title} ${card.dataset.name||''} ${card.textContent||''}`),cas:new Set((card.dataset.name||'').match(casPattern)||[])};
+    const {words,specs}=splitSpecs(title);
+    return {card,index,title,href:hrefOf(card),words,terms:nameTerms(words),specs,
+      context:normalize(card.dataset.name||'').split(' '),
+      cas:new Set((card.querySelector('.cas-pill')?.textContent||card.dataset.name||'').match(casPattern)||[])};
   }
   const products=cards.map(productInfo);
-  const infoByCard=new Map(products.map(info=>[info.card,info]));
-  function scoreProduct(info,rawQuery){
-    const cas=exactCAS(rawQuery);
-    if(cas)return info.cas.has(cas)?0:9999;
-    const q=normalize(rawQuery);
-    if(!q)return 9999;
-    const hay=info.hay;
-    const title=normalize(info.title);
-    if(title.includes(q))return 0;
-    if(hay.includes(q))return 1;
-    if(q.length>=4&&!q.includes(' ')){
-      const titleDistance=Math.min(...title.split(' ').filter(token=>token.length>=3).map(token=>levenshtein(q,token)));
-      if(titleDistance<=Math.max(1,Math.floor(q.length*.2)))return 1+titleDistance/10;
-    }
-    const qTokens=q.split(' ').filter(Boolean);
-    const hTokens=hay.split(' ').filter(Boolean);
-    let total=0, matched=0;
-    for(const qt of qTokens){
-      if(qt.length<2)continue;
-      let best=999;
-      for(const ht of hTokens){
-        if(ht.includes(qt)||qt.includes(ht)){best=0;break;}
-        if(qt.length>=3 && ht.length>=3){
-          const d=levenshtein(qt,ht);
-          if(d<best)best=d;
-        }
-      }
-      const tolerance=qt.length<=4?1:Math.max(1,Math.floor(qt.length*.32));
-      if(best<=tolerance){matched++;total+=best;} else total+=6;
-    }
-    if(!qTokens.length)return 9999;
-    return matched?2+total+(qTokens.length-matched)*4:9999;
+  const grid=search?.closest('.catalogue-page-content')?.querySelector('.catalogue-product-grid');
+  function scoreProduct(info,q){
+    if(q.cas)return info.cas.has(q.cas)?0:Infinity;
+    if(q.specs.some(wanted=>!info.specs.some(known=>
+      known.number===wanted.number&&(wanted.unit?known.unit===wanted.unit:!known.unit||known.unit==='%'))))return Infinity;
+    if(!q.terms.length)return q.specs.length?0:Infinity;
+    if(info.words===q.words)return 0;
+    const named=q.terms.every(term=>info.terms.some(word=>word===term||
+      (term.length>=3&&!/\d/.test(term)&&word.startsWith(term))));
+    if(named)return 1;
+    // Do not infer identity or a grade from applications, or from a typo.
+    if(q.specs.length)return Infinity;
+    // Keep literal application/category search, but only below name matches.
+    if(q.terms.every(term=>info.context.includes(term)))return 3;
+    const distances=q.terms.map(term=>{
+      if(info.terms.includes(term))return 0;
+      if(term.length<4||/\d/.test(term))return Infinity;
+      return Math.min(...info.words.split(' ').filter(word=>word.length>=4&&!/\d/.test(word)).map(word=>levenshtein(term,word)));
+    });
+    if(distances.every((d,i)=>d<=(q.terms[i].length>=7?2:1)))return 4+distances.reduce((a,b)=>a+b,0)/10;
+    return Infinity;
+  }
+  function rankedMatches(raw){
+    const q=queryInfo(raw);
+    return products.filter(info=>inCategory(info.card))
+      .map(info=>({info,score:scoreProduct(info,q)}))
+      .filter(match=>Number.isFinite(match.score))
+      .sort((a,b)=>a.score-b.score||a.info.index-b.info.index)
+      .map(match=>match.info);
   }
   function closeAll(){accordions.forEach(cat=>{cat.open=false;});}
   function openOnly(target){accordions.forEach(cat=>{cat.open=(cat===target);});}
@@ -134,22 +158,12 @@ function initCatalogue(){
     if(!box.isConnected)search.parentElement?.after(box);
     return box;
   }
-  function suggestionCandidates(q){
-    const nq=normalize(q);
-    if(nq.length<2)return [];
-    return products
-      .filter(info=>inCategory(info.card))
-      .map(info=>({...info,score:scoreProduct(info,q)}))
-      .filter(info=>info.score<9999)
-      .sort((a,b)=>a.score-b.score || a.title.localeCompare(b.title))
-      .slice(0,8);
-  }
-  function renderSuggestions(q){
+  function renderSuggestions(q,matchesForQuery){
     const box=ensureSuggestionBox();
     if(!box)return;
     const nq=normalize(q);
     if(nq.length<2){box.classList.remove('visible');box.innerHTML='';return;}
-    const matches=suggestionCandidates(q);
+    const matches=(matchesForQuery||rankedMatches(q)).slice(0,8);
     box.innerHTML='';
     const help=document.createElement('div');
     help.className='suggestion-help';
@@ -185,22 +199,19 @@ function initCatalogue(){
     });
     box.classList.add('visible');
   }
-  function productMatchesQuery(card,q){
-    const nq=normalize(q);
-    if(!nq)return true;
-    const info=infoByCard.get(card);
-    return scoreProduct(info,q)<=Math.max(2,Math.floor(nq.length*.55));
-  }
   function applyVisibility(){
     const q=(search?.value||'').trim();
-    let visible=0;
-    cards.forEach(card=>{
-      const okCat=inCategory(card);
-      const okQ=!q||productMatchesQuery(card,q);
-      const show=okCat&&okQ;
-      card.classList.toggle('hidden',!show);
-      if(show) visible++;
-    });
+    const matches=normalize(q)?rankedMatches(q):products.filter(info=>inCategory(info.card));
+    const visibleCards=new Set(matches.map(info=>info.card));
+    cards.forEach(card=>card.classList.toggle('hidden',!visibleCards.has(card)));
+    if(grid){
+      const inGrid=info=>info.card.parentElement===grid;
+      const ordered=(q?[...matches,...products.filter(info=>!visibleCards.has(info.card))]:products)
+        .filter(inGrid).map(info=>info.card);
+      // DOM order also controls keyboard and screen-reader navigation order.
+      ordered.forEach((card,i)=>{if(grid.children[i]!==card)grid.insertBefore(card,grid.children[i]||null);});
+    }
+    const visible=matches.length;
     accordions.forEach(cat=>{
       const hasVisible=!!cat.querySelector('.product-card:not(.hidden)');
       cat.style.display=hasVisible?'':'none';
@@ -208,7 +219,7 @@ function initCatalogue(){
     });
     if(result) result.textContent=visible;
     if(no) no.classList.toggle('visible',visible===0);
-    renderSuggestions(q);
+    renderSuggestions(q,matches);
     return {q,visible};
   }
   function run(source='init'){

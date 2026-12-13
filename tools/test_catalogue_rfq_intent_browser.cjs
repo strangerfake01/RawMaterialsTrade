@@ -34,6 +34,47 @@ const cases=[
       await page.locator('[data-cat="all"]').first().click();
       await search.fill(typo);
       assert.ok((await page.locator('.product-suggestion-name').allTextContents()).some(t=>/glyc|glic/i.test(t)),typo);
+      const spellings={en:['glycerin','glycerine'],hu:['glicerin'],'de-AT':['Glycerin']}[locale];
+      const grid=page.locator('.catalogue-product-grid');
+      const visible=grid.locator('.product-card:visible');
+      const visibleLinks=()=>visible.locator('.product-detail-link').evaluateAll(links=>links.map(a=>a.getAttribute('href')));
+      const grade=locale.toLowerCase()+'-glicerin-99-5-food.html';
+      const industrial=locale.toLowerCase()+'-glicerin-industrial.html';
+      for(const name of spellings){
+        for(const spec of ['99.5','99,5 %','99.50%']){
+          await search.fill(name+' '+spec);
+          assert.deepEqual(await visibleLinks(),[grade],locale+' '+name+' '+spec);
+          assert.equal(await page.locator('#resultCount').textContent(),'1');
+          assert.equal(await page.locator('#productSuggestions [role="option"]').count(),1);
+          assert.equal(await grid.locator('.product-card').first().locator('.product-detail-link').getAttribute('href'),grade);
+        }
+        for(const spec of ['99,4%','99.55%','99.5 g/l']){
+          await search.fill(name+' '+spec);
+          assert.deepEqual(await visibleLinks(),[],locale+' '+name+' '+spec);
+          assert.equal(await page.locator('#productSuggestions [role="option"]').count(),0);
+        }
+      }
+      await search.fill('56-81-5');
+      assert.deepEqual(new Set(await visibleLinks()),new Set([grade,industrial]));
+      await search.fill('56-81-6');
+      assert.deepEqual(await visibleLinks(),[]);
+      await search.fill('1317-38-0');
+      assert.equal((await visibleLinks()).length,1);
+      assert.equal(await page.locator('.product-card').count(),127);
+      assert.equal(await grid.locator('.product-card').count(),127);
+      await search.press('Escape');
+      assert.equal(await page.locator('#productSuggestions').isVisible(),false);
+      await search.fill('');
+      assert.equal(await visible.count(),127);
+      assert.ok((await grid.locator('.product-card').first().locator('.product-detail-link').getAttribute('href')).includes('aceton'));
+      await search.fill(spellings[0]+' 99.5');
+      await page.locator('#productSuggestions [role="option"]').first().press('Enter');
+      await page.waitForURL('**/'+grade);
+      const quoteParam={en:'quotation',hu:'aj%C3%A1nlat','de-AT':'Angebot'}[locale];
+      const gradeRfq=await page.locator('a[href*="docs='+quoteParam+'"]').first().getAttribute('href');
+      await page.goto(new URL(gradeRfq,origin).href);
+      assert.ok((await page.locator('#product').inputValue()).includes('56-81-5'));
+      assert.match(await page.locator('#product').inputValue(),/99[.,]5/);
       const source='/'+locale.toLowerCase()+'-utszoro-so-deicing.html';
       await page.goto(origin+source);
       const links=await page.locator('a[href*="docs="]').evaluateAll(ls=>ls.map(a=>a.href));
@@ -55,7 +96,7 @@ const cases=[
       await noJs.goto(new URL(cta,origin).href);
       assert.equal(await noJs.locator('noscript a[href="mailto:office@rawmaterialstrade.com"]').count(),1);
       await fallback.close();
-      console.log('PASS',locale,'exact CAS, result visibility, filter parity, tolerant name search, three form intents, HTML/email fallback');
+      console.log('PASS',locale,'CAS, graded search and near misses, grid/suggestions, keyboard/reset, exact quote prefill and fallback');
     }
   }finally{await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
