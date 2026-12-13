@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Check that every same-CAS group is assigned exactly one review priority."""
 import csv
+import os
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 queue = ROOT / "reports" / "same-cas-review-queue.csv"
-plan = ROOT / "docs" / "same-cas-review-priorities-2026-11-10.md"
+plan = Path(os.environ["RMT_PRIVATE_REVIEW_PRIORITIES"])
 rows = list(csv.DictReader(queue.open(encoding="utf-8", newline="")))
 expected = {r["cas"] for r in rows}
 content = plan.read_text(encoding="utf-8")

@@ -17,7 +17,17 @@ high_risk = {
 email = re.compile(r"(?<![\w.+-])[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}(?![\w.-])", re.I)
 
 public_domains = {"rawmaterialstrade.com"}
-issues = []
+internal_exports = {
+    "AI-ENTITY-SEO-FIX-REPORT-2026-07-09.txt",
+    "FELTOLTES.txt",
+    "GA4-GDPR-SETUP-2026-07-13.txt",
+    "docs/same-cas-review-priorities-2026-11-10.md",
+}
+issues = [
+    (rel, "internal operational export")
+    for rel in filter(None, paths)
+    if rel in internal_exports or rel.startswith(("HANDOFF/", "reports/"))
+]
 emails = set()
 review_paths = set()
 for rel in filter(None, paths):

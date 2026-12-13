@@ -7,6 +7,7 @@ It does not certify CAS, formula, EC, supplier documentation, or compliance.
 import argparse
 import csv
 import io
+import hashlib
 import json
 import re
 import sys
@@ -116,8 +117,9 @@ if __name__=="__main__":
     args=parser.parse_args()
     content,rows=build()
     if args.check:
-        if not OUT.exists() or OUT.read_text(encoding="utf-8")!=content:
-            print("Product evidence report is stale; run: python3 tools/audit_product_evidence_depth.py")
+        pin = (ROOT / 'config' / 'catalogue-audit-sha256.txt').read_text(encoding='ascii').splitlines()[0].split()[0]
+        if hashlib.sha256(content.encode('utf-8')).hexdigest() != pin:
+            print("Product evidence inventory differs from the reviewed digest; regenerate privately and review the change")
             sys.exit(1)
     else:
         OUT.parent.mkdir(parents=True,exist_ok=True)

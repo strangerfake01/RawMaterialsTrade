@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Withdraw unverified automated PubChem identity/formula assertions without inventing facts."""
 import csv
+import os
+
+if not os.environ.get('RMT_PRIVATE_SOURCE_REGISTER'):
+    raise SystemExit('Set RMT_PRIVATE_SOURCE_REGISTER to the authorized private register before running remediation')
 import json
 import re
 from pathlib import Path
@@ -37,7 +41,7 @@ for entity in registry['entities']:
     quarantined += 1
 REG.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
-src = ROOT / 'HANDOFF' / 'SOURCE-REGISTER.csv'
+src = Path(os.environ['RMT_PRIVATE_SOURCE_REGISTER'])
 with src.open(encoding='utf-8', newline='') as f:
     reader = csv.DictReader(f)
     fields, rows = reader.fieldnames, list(reader)
@@ -52,7 +56,7 @@ with src.open('w', encoding='utf-8', newline='') as f:
     writer.writeheader()
     writer.writerows(rows)
 
-report = ROOT / 'HANDOFF' / 'CHEMISTRY-SOURCE-REMEDIATION.md'
+report = src.with_name('CHEMISTRY-SOURCE-REMEDIATION.md')
 report.write_text(
     '# Chemical source integrity remediation\n\n'
     f'- Removed unverified PubChem formula comparisons from {changed} language product pages.\n'

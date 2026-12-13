@@ -5,7 +5,7 @@
 ## Public repository
 - `product-substitutions.json` must remain an empty list until a separately designed, privacy-reviewed public recommendation format exists.
 - `scripts/check-public-substitution-confidentiality.py` fails CI when any internal substitution record is added to that file.
-- `reports/same-cas-review-queue.csv` is a **catalogue-only screening queue**, not a supplier evidence register.
+- `reports/same-cas-review-queue.csv` is generated for checks but never committed. The source register and review priorities are maintained in restricted storage.
 - Public product pages may describe chemical identity, specifications and the Raw Materials Trade service, but must not disclose the source of supply.
 
 ## Restricted internal system (not this repository)
