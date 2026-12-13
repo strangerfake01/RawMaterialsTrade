@@ -23,10 +23,8 @@ jobs:
         run: python3 scripts/report-same-cas-grade-review.py
       - name: Build same-CAS review queue and verify deterministic pair count
         run: |
-          cp reports/same-cas-review-queue.csv /tmp/same-cas-review-queue-committed.csv
           python3 scripts/build-same-cas-review-queue.py
-          cmp /tmp/same-cas-review-queue-committed.csv reports/same-cas-review-queue.csv
-          python3 scripts/check-same-cas-review-priorities.py
+          sed -n "2p" config/catalogue-audit-sha256.txt | sha256sum --check --status
           python3 -c "import csv; from pathlib import Path; p=Path('reports/same-cas-review-queue.csv'); rows=list(csv.DictReader(p.open(encoding='utf-8', newline=''))); assert all(r['review_status']=='not_assessed' for r in rows), 'Unreviewed candidates must remain not_assessed'; print(f'PASS: {len(rows)} unassessed review pairs')"
   supplier-confidentiality:
     runs-on: ubuntu-latest

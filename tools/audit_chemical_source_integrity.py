@@ -2,6 +2,7 @@
 """Fail if previously unverified chemical source matches leak into public claims."""
 import csv
 import json
+import os
 import re
 from pathlib import Path
 
@@ -35,11 +36,19 @@ for e in registry:
     elif e.get('pubchem_cid') is not None or e.get('pubchem_formula') is not None:
         errors.append('PubChem mapping lacking verified provenance: ' + e['id'])
 
-with (root / 'HANDOFF/SOURCE-REGISTER.csv').open(encoding='utf-8', newline='') as f:
-    rows = list(csv.DictReader(f))
-for row in rows:
-    if row['source_type'].casefold() == 'pubchem' and row['evidence_status'] != 'needs-independent-verification':
-        errors.append('Unreviewed PubChem source incorrectly marked verified: ' + row['product_id'])
+# The private register is reviewed in restricted runs, not in public CI.
+rows = []
+register = os.environ.get('RMT_PRIVATE_SOURCE_REGISTER')
+if register:
+    with Path(register).open(encoding='utf-8', newline='') as f:
+        rows = list(csv.DictReader(f))
+    if not rows:
+        errors.append('Private source register is empty')
+    for row in rows:
+        if row['source_type'].casefold() == 'pubchem' and row['evidence_status'] != 'needs-independent-verification':
+            errors.append('Unreviewed PubChem source incorrectly marked verified')
+else:
+    print('Private register not loaded; checking public entity registry, HTML and schema only')
 
 pages = 0
 for path in root.glob('*.html'):
