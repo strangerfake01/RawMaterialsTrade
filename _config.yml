@@ -1,0 +1,13 @@
+# Internal engineering files are never part of the production site.
+exclude:
+  - HANDOFF
+  - audits
+  - config
+  - docs
+  - reports
+  - scripts
+  - tools
+  - AUDIT_ES_TELEPITES_HU.md
+  - DEPLOYMENT-CLOUDFLARE-2026-08-10.md
+  - FINAL-AUDIT-2026-08-10.md
+  - PSI-JAVITAS-2026-08-10.md
