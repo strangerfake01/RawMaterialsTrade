@@ -26,6 +26,22 @@
         "cas": "67-64-1",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/180",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Aceton",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Aceton",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "67-64-1",
+        "source_url": "https://www.wikidata.org/wiki/Q49546",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Acetone",
+          "hu": "https://hu.wikipedia.org/wiki/Aceton",
+          "de": "https://de.wikipedia.org/wiki/Aceton"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -51,6 +67,22 @@
         "cas": "10043-01-3",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24850",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Alum%C3%ADnium-szulf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Aluminiumsulfat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10043-01-3",
+        "source_url": "https://www.wikidata.org/wiki/Q421857",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Aluminium_sulfate",
+          "hu": "https://hu.wikipedia.org/wiki/Alum%C3%ADnium-szulf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Aluminiumsulfat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -76,6 +108,22 @@
         "cas": "10043-01-3",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24850",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Alum%C3%ADnium-szulf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Aluminiumsulfat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10043-01-3",
+        "source_url": "https://www.wikidata.org/wiki/Q421857",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Aluminium_sulfate",
+          "hu": "https://hu.wikipedia.org/wiki/Alum%C3%ADnium-szulf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Aluminiumsulfat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -103,6 +151,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/14923",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Amm%C3%B3nium-hidroxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Ammoniakwasser",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1336-21-6",
+        "source_url": "https://www.wikidata.org/wiki/Q421888",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Ammonia_solution",
+          "hu": "https://hu.wikipedia.org/wiki/Amm%C3%B3nium-hidroxid",
+          "de": "https://de.wikipedia.org/wiki/Ammoniakwasser"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -130,6 +194,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/25517",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Amm%C3%B3nium-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Ammoniumchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "12125-02-9",
+        "source_url": "https://www.wikidata.org/wiki/Q188543",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Ammonium_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Amm%C3%B3nium-klorid",
+          "de": "https://de.wikipedia.org/wiki/Ammoniumchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -155,6 +235,22 @@
         "cas": "6484-52-2",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/22985",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Amm%C3%B3nium-nitr%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Ammoniumnitrat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "6484-52-2",
+        "source_url": "https://www.wikidata.org/wiki/Q182329",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Ammonium_nitrate",
+          "hu": "https://hu.wikipedia.org/wiki/Amm%C3%B3nium-nitr%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Ammoniumnitrat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -182,6 +278,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6097028",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Amm%C3%B3nium-szulf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Ammoniumsulfat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7783-20-2",
+        "source_url": "https://www.wikidata.org/wiki/Q191831",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Ammonium_sulfate",
+          "hu": "https://hu.wikipedia.org/wiki/Amm%C3%B3nium-szulf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Ammoniumsulfat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -209,6 +321,20 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/54670067",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Vitamin_C",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "50-81-7",
+        "source_url": "https://www.wikidata.org/wiki/Q199678",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Vitamin_C",
+          "de": "https://de.wikipedia.org/wiki/Vitamin_C"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -232,14 +358,24 @@
         "source_method": "PubChem official CAS-name lookup and returned CID synonyms",
         "status": "NO_EXACT_CAS_REFERENCE_RETURNED",
         "note": "No exact reference returned by this search; not proof that no authoritative record exists."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1302-78-9",
+        "source_url": "https://www.wikidata.org/wiki/Q27273576",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
       "id": "borax-dekahidrat-industrial",
       "cas": "1303-96-4",
-      "wikidata_qid": "Q21060906",
-      "wikidata_label": "sodium tetraborate octahydrate",
-      "wikipedia_en": "https://en.wikipedia.org/wiki/Borax",
+      "wikidata_qid": null,
+      "wikidata_label": null,
+      "wikipedia_en": null,
       "sameAs_status": "needs-confirmation",
       "pubchem_cid": null,
       "pubchem_formula": null,
@@ -259,6 +395,14 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/16211214",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "FORM_NOT_CONFIRMED",
+        "cas": "1303-96-4",
+        "note": "The source label describes an octahydrate although the catalogue names a decahydrate; exact hydration unresolved."
       }
     },
     {
@@ -286,6 +430,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/86341921",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "12179-04-3",
+        "source_url": "https://www.wikidata.org/wiki/Q21060907",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -311,6 +465,22 @@
         "cas": "16731-55-8",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/28019",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-metabiszulfit",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Kaliumdisulfit",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "16731-55-8",
+        "source_url": "https://www.wikidata.org/wiki/Q417881",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Potassium_metabisulfite",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-metabiszulfit",
+          "de": "https://de.wikipedia.org/wiki/Kaliumdisulfit"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -338,6 +508,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/444305",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "87-69-4",
+        "source_url": "https://www.wikidata.org/wiki/Q18226455",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -363,6 +543,22 @@
         "cas": "10043-35-3",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/7628",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/B%C3%B3rsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Bors%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10043-35-3",
+        "source_url": "https://www.wikidata.org/wiki/Q187045",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Boric_acid",
+          "hu": "https://hu.wikipedia.org/wiki/B%C3%B3rsav",
+          "de": "https://de.wikipedia.org/wiki/Bors%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -388,6 +584,22 @@
         "cas": "71-36-3",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/263",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N-butanol",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/1-Butanol",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "71-36-3",
+        "source_url": "https://www.wikidata.org/wiki/Q16391",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/1-Butanol",
+          "hu": "https://hu.wikipedia.org/wiki/N-butanol",
+          "de": "https://de.wikipedia.org/wiki/1-Butanol"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -413,6 +625,20 @@
         "cas": "112-34-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/8177",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Butyldiglycol",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "112-34-5",
+        "source_url": "https://www.wikidata.org/wiki/Q1018210",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Diethylene_glycol_butyl_ether",
+          "de": "https://de.wikipedia.org/wiki/Butyldiglycol"
+        },
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -438,6 +664,20 @@
         "cas": "111-76-2",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/8133",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Ethylenglycolmonobutylether",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "111-76-2",
+        "source_url": "https://www.wikidata.org/wiki/Q421557",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/2-Butoxyethanol",
+          "de": "https://de.wikipedia.org/wiki/Ethylenglycolmonobutylether"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -465,6 +705,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/7967",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Ciklohexanon",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Cyclohexanon",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "108-94-1",
+        "source_url": "https://www.wikidata.org/wiki/Q409178",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Cyclohexanone",
+          "hu": "https://hu.wikipedia.org/wiki/Ciklohexanon",
+          "de": "https://de.wikipedia.org/wiki/Cyclohexanon"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -490,6 +746,22 @@
         "cas": "7646-85-7",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5727",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Cink-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Zinkchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7646-85-7",
+        "source_url": "https://www.wikidata.org/wiki/Q204714",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Zinc_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Cink-klorid",
+          "de": "https://de.wikipedia.org/wiki/Zinkchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -515,6 +787,22 @@
         "cas": "7646-85-7",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5727",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Cink-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Zinkchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7646-85-7",
+        "source_url": "https://www.wikidata.org/wiki/Q204714",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Zinc_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Cink-klorid",
+          "de": "https://de.wikipedia.org/wiki/Zinkchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -542,6 +830,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/3007857",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Cink-oxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Zinkoxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1314-13-2",
+        "source_url": "https://www.wikidata.org/wiki/Q190077",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Zinc_oxide",
+          "hu": "https://hu.wikipedia.org/wiki/Cink-oxid",
+          "de": "https://de.wikipedia.org/wiki/Zinkoxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -569,6 +873,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/62639",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7446-19-7",
+        "source_url": "https://www.wikidata.org/wiki/Q27286751",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -596,6 +910,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/62639",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7446-19-7",
+        "source_url": "https://www.wikidata.org/wiki/Q27286751",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -621,6 +945,22 @@
         "cas": "77-92-9",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/311",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Citromsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Citronens%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "77-92-9",
+        "source_url": "https://www.wikidata.org/wiki/Q159683",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Citric_acid",
+          "hu": "https://hu.wikipedia.org/wiki/Citromsav",
+          "de": "https://de.wikipedia.org/wiki/Citronens%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -646,6 +986,20 @@
         "cas": "7783-28-0",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24540",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Diammoniumhydrogenphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7783-28-0",
+        "source_url": "https://www.wikidata.org/wiki/Q418889",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Diammonium_phosphate",
+          "de": "https://de.wikipedia.org/wiki/Diammoniumhydrogenphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -671,6 +1025,20 @@
         "cas": "111-46-6",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/8117",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Diethylenglycol",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "111-46-6",
+        "source_url": "https://www.wikidata.org/wiki/Q421902",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Diethylene_glycol",
+          "de": "https://de.wikipedia.org/wiki/Diethylenglycol"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -696,6 +1064,20 @@
         "cas": "7758-11-4",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24450",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Dikaliumhydrogenphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7758-11-4",
+        "source_url": "https://www.wikidata.org/wiki/Q403721",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Dipotassium_phosphate",
+          "de": "https://de.wikipedia.org/wiki/Dikaliumhydrogenphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -721,6 +1103,20 @@
         "cas": "7758-16-9",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24451",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Dinatriumdihydrogendiphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7758-16-9",
+        "source_url": "https://www.wikidata.org/wiki/Q418498",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Disodium_pyrophosphate",
+          "de": "https://de.wikipedia.org/wiki/Dinatriumdihydrogendiphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -746,6 +1142,20 @@
         "cas": "7558-79-4",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24203",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Dinatriumhydrogenphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7558-79-4",
+        "source_url": "https://www.wikidata.org/wiki/Q418448",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Disodium_phosphate",
+          "de": "https://de.wikipedia.org/wiki/Dinatriumhydrogenphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -771,6 +1181,20 @@
         "cas": "7758-16-9",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24451",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Dinatriumdihydrogendiphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7758-16-9",
+        "source_url": "https://www.wikidata.org/wiki/Q418498",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Disodium_pyrophosphate",
+          "de": "https://de.wikipedia.org/wiki/Dinatriumdihydrogendiphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -798,6 +1222,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/176",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Ecetsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Essigs%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "64-19-7",
+        "source_url": "https://www.wikidata.org/wiki/Q47512",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Acetic_acid",
+          "hu": "https://hu.wikipedia.org/wiki/Ecetsav",
+          "de": "https://de.wikipedia.org/wiki/Essigs%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -825,6 +1265,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/176",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Ecetsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Essigs%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "64-19-7",
+        "source_url": "https://www.wikidata.org/wiki/Q47512",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Acetic_acid",
+          "hu": "https://hu.wikipedia.org/wiki/Ecetsav",
+          "de": "https://de.wikipedia.org/wiki/Essigs%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -850,14 +1306,30 @@
         "cas": "108-24-7",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/7918",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Ecetsav-anhidrid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Essigs%C3%A4ureanhydrid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "108-24-7",
+        "source_url": "https://www.wikidata.org/wiki/Q407775",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Acetic_anhydride",
+          "hu": "https://hu.wikipedia.org/wiki/Ecetsav-anhidrid",
+          "de": "https://de.wikipedia.org/wiki/Essigs%C3%A4ureanhydrid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
       "id": "edta-na2-na4-industrial",
       "cas": "6381-92-6",
-      "wikidata_qid": "Q27133406",
-      "wikidata_label": "EDTA disodium salt dihydrate",
-      "wikipedia_en": "https://en.wikipedia.org/wiki/Ethylenediaminetetraacetic_acid",
+      "wikidata_qid": null,
+      "wikidata_label": null,
+      "wikipedia_en": null,
       "sameAs_status": "needs-confirmation",
       "pubchem_cid": null,
       "pubchem_formula": null,
@@ -877,6 +1349,14 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/44120005",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "FORM_NOT_CONFIRMED",
+        "cas": "6381-92-6",
+        "note": "The source describes disodium EDTA dihydrate only; it cannot identify both listed sodium salts."
       }
     },
     {
@@ -902,6 +1382,22 @@
         "cas": "141-78-6",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/8857",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Etil-acet%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Essigs%C3%A4ureethylester",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "141-78-6",
+        "source_url": "https://www.wikidata.org/wiki/Q407153",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Ethyl_acetate",
+          "hu": "https://hu.wikipedia.org/wiki/Etil-acet%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Essigs%C3%A4ureethylester"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -927,6 +1423,22 @@
         "cas": "7647-14-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5234",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7647-14-5",
+        "source_url": "https://www.wikidata.org/wiki/Q2314",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-klorid",
+          "de": "https://de.wikipedia.org/wiki/Natriumchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -952,6 +1464,22 @@
         "cas": "7664-38-2",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Foszforsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Phosphors%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7664-38-2",
+        "source_url": "https://www.wikidata.org/wiki/Q184782",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Phosphoric_acid",
+          "hu": "https://hu.wikipedia.org/wiki/Foszforsav",
+          "de": "https://de.wikipedia.org/wiki/Phosphors%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -977,6 +1505,22 @@
         "cas": "7664-38-2",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1004",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Foszforsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Phosphors%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7664-38-2",
+        "source_url": "https://www.wikidata.org/wiki/Q184782",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Phosphoric_acid",
+          "hu": "https://hu.wikipedia.org/wiki/Foszforsav",
+          "de": "https://de.wikipedia.org/wiki/Phosphors%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1002,6 +1546,22 @@
         "cas": "56-81-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/753",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Glicerin",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Glycerin",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "56-81-5",
+        "source_url": "https://www.wikidata.org/wiki/Q132501",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Glycerol",
+          "hu": "https://hu.wikipedia.org/wiki/Glicerin",
+          "de": "https://de.wikipedia.org/wiki/Glycerin"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1027,6 +1587,22 @@
         "cas": "56-81-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/753",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Glicerin",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Glycerin",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "56-81-5",
+        "source_url": "https://www.wikidata.org/wiki/Q132501",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Glycerol",
+          "hu": "https://hu.wikipedia.org/wiki/Glicerin",
+          "de": "https://de.wikipedia.org/wiki/Glycerin"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1052,6 +1628,16 @@
         "cas": "56-40-6",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/750",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "56-40-6",
+        "source_url": "https://www.wikidata.org/wiki/Q106345678",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -1079,6 +1665,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/284",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Hangyasav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Ameisens%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "64-18-6",
+        "source_url": "https://www.wikidata.org/wiki/Q161233",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Formic_acid",
+          "hu": "https://hu.wikipedia.org/wiki/Hangyasav",
+          "de": "https://de.wikipedia.org/wiki/Ameisens%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1104,14 +1706,30 @@
         "cas": "7722-84-1",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/784",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Hidrog%C3%A9n-peroxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Wasserstoffperoxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7722-84-1",
+        "source_url": "https://www.wikidata.org/wiki/Q171877",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Hydrogen_peroxide",
+          "hu": "https://hu.wikipedia.org/wiki/Hidrog%C3%A9n-peroxid",
+          "de": "https://de.wikipedia.org/wiki/Wasserstoffperoxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
       "id": "ioncserelt-viz-industrial",
       "cas": "7732-18-5",
-      "wikidata_qid": "Q274959",
-      "wikidata_label": "distilled water",
-      "wikipedia_en": "https://en.wikipedia.org/wiki/Purified_water",
+      "wikidata_qid": null,
+      "wikidata_label": null,
+      "wikipedia_en": null,
       "sameAs_status": "needs-confirmation",
       "pubchem_cid": null,
       "pubchem_formula": null,
@@ -1129,6 +1747,14 @@
         "cas": "7732-18-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "FORM_NOT_CONFIRMED",
+        "cas": "7732-18-5",
+        "note": "The source entity describes distilled water, not the catalogue’s deionized water."
       }
     },
     {
@@ -1154,6 +1780,22 @@
         "cas": "67-63-0",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/3776",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Izopropanol",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/2-Propanol",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "67-63-0",
+        "source_url": "https://www.wikidata.org/wiki/Q16392",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Isopropyl_alcohol",
+          "hu": "https://hu.wikipedia.org/wiki/Izopropanol",
+          "de": "https://de.wikipedia.org/wiki/2-Propanol"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1179,6 +1821,22 @@
         "cas": "7789-80-2",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24619",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Kalcium-jod%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Calciumiodat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7789-80-2",
+        "source_url": "https://www.wikidata.org/wiki/Q2185998",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Calcium_iodate",
+          "hu": "https://hu.wikipedia.org/wiki/Kalcium-jod%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Calciumiodat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1204,6 +1862,22 @@
         "cas": "471-34-1",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/10112",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Kalcium-karbon%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Calciumcarbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "471-34-1",
+        "source_url": "https://www.wikidata.org/wiki/Q23767",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Calcium_carbonate",
+          "hu": "https://hu.wikipedia.org/wiki/Kalcium-karbon%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Calciumcarbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1231,6 +1905,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5284359",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Kalcium-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Calciumchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10043-52-4",
+        "source_url": "https://www.wikidata.org/wiki/Q208451",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Calcium_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Kalcium-klorid",
+          "de": "https://de.wikipedia.org/wiki/Calciumchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1258,6 +1948,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5284359",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Kalcium-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Calciumchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10043-52-4",
+        "source_url": "https://www.wikidata.org/wiki/Q208451",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Calcium_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Kalcium-klorid",
+          "de": "https://de.wikipedia.org/wiki/Calciumchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1285,6 +1991,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5284359",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Kalcium-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Calciumchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10043-52-4",
+        "source_url": "https://www.wikidata.org/wiki/Q208451",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Calcium_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Kalcium-klorid",
+          "de": "https://de.wikipedia.org/wiki/Calciumchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1312,6 +2034,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/9605257",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-ferrocianid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Kaliumhexacyanidoferrat(II)",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "13943-58-3",
+        "source_url": "https://www.wikidata.org/wiki/Q422017",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Potassium_ferrocyanide",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-ferrocianid",
+          "de": "https://de.wikipedia.org/wiki/Kaliumhexacyanidoferrat(II)"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1337,6 +2075,22 @@
         "cas": "1310-58-3",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/14797",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-hidroxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Kaliumhydroxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1310-58-3",
+        "source_url": "https://www.wikidata.org/wiki/Q132298",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Potassium_hydroxide",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-hidroxid",
+          "de": "https://de.wikipedia.org/wiki/Kaliumhydroxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1362,6 +2116,22 @@
         "cas": "1310-58-3",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/14797",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-hidroxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Kaliumhydroxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1310-58-3",
+        "source_url": "https://www.wikidata.org/wiki/Q132298",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Potassium_hydroxide",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-hidroxid",
+          "de": "https://de.wikipedia.org/wiki/Kaliumhydroxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1389,6 +2159,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/23665710",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-jod%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Kaliumiodat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7758-05-6",
+        "source_url": "https://www.wikidata.org/wiki/Q414599",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Potassium_iodate",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-jod%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Kaliumiodat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1414,6 +2200,22 @@
         "cas": "7681-11-0",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/4875",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-jodid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Kaliumiodid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7681-11-0",
+        "source_url": "https://www.wikidata.org/wiki/Q121874",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Potassium_iodide",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-jodid",
+          "de": "https://de.wikipedia.org/wiki/Kaliumiodid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1439,6 +2241,22 @@
         "cas": "584-08-7",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/11430",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-karbon%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Kaliumcarbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "584-08-7",
+        "source_url": "https://www.wikidata.org/wiki/Q379885",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Potassium_carbonate",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-karbon%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Kaliumcarbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1462,6 +2280,13 @@
         "sameAs": "withheld",
         "status": "NO_SINGLE_CATALOGUE_CAS",
         "note": "No single CAS identifier to resolve. Substance family or mixture remains for documentation review."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "NO_CANDIDATE",
+        "note": "No documented single external reference concept; product identity remains unverified."
       }
     },
     {
@@ -1487,6 +2312,22 @@
         "cas": "57-13-6",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1176",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Karbamid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Harnstoff",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "57-13-6",
+        "source_url": "https://www.wikidata.org/wiki/Q48318",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Urea",
+          "hu": "https://hu.wikipedia.org/wiki/Karbamid",
+          "de": "https://de.wikipedia.org/wiki/Harnstoff"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1514,6 +2355,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5362487",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A9n",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Schwefel",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7704-34-9",
+        "source_url": "https://www.wikidata.org/wiki/Q682",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sulfur",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A9n",
+          "de": "https://de.wikipedia.org/wiki/Schwefel"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1539,6 +2396,22 @@
         "cas": "7664-93-9",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1118",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A9nsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Schwefels%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7664-93-9",
+        "source_url": "https://www.wikidata.org/wiki/Q4118",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sulfuric_acid",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A9nsav",
+          "de": "https://de.wikipedia.org/wiki/Schwefels%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1564,6 +2437,22 @@
         "cas": "7778-54-3",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24504",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Kalcium-hipoklorit",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Calciumhypochlorit",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7778-54-3",
+        "source_url": "https://www.wikidata.org/wiki/Q407300",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Calcium_hypochlorite",
+          "hu": "https://hu.wikipedia.org/wiki/Kalcium-hipoklorit",
+          "de": "https://de.wikipedia.org/wiki/Calciumhypochlorit"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1589,6 +2478,20 @@
         "cas": "513-79-1",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/10565",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Cobalt(II)-carbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "513-79-1",
+        "source_url": "https://www.wikidata.org/wiki/Q419804",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Cobalt(II)_carbonate",
+          "de": "https://de.wikipedia.org/wiki/Cobalt(II)-carbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1614,6 +2517,22 @@
         "cas": "546-93-0",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/11029",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-karbon%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Magnesiumcarbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "546-93-0",
+        "source_url": "https://www.wikidata.org/wiki/Q407931",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Magnesium_carbonate",
+          "hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-karbon%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Magnesiumcarbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1641,6 +2560,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24644",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7791-18-6",
+        "source_url": "https://www.wikidata.org/wiki/Q19364448",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -1668,6 +2597,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24644",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7791-18-6",
+        "source_url": "https://www.wikidata.org/wiki/Q19364448",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -1693,6 +2632,22 @@
         "cas": "10377-60-3",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/25212",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-nitr%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Magnesiumnitrat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10377-60-3",
+        "source_url": "https://www.wikidata.org/wiki/Q411014",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Magnesium_nitrate",
+          "hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-nitr%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Magnesiumnitrat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1718,6 +2673,22 @@
         "cas": "1309-48-4",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/14792",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-oxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Magnesiumoxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1309-48-4",
+        "source_url": "https://www.wikidata.org/wiki/Q214769",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Magnesium_oxide",
+          "hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-oxid",
+          "de": "https://de.wikipedia.org/wiki/Magnesiumoxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1743,6 +2714,22 @@
         "cas": "1309-48-4",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/14792",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-oxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Magnesiumoxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1309-48-4",
+        "source_url": "https://www.wikidata.org/wiki/Q214769",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Magnesium_oxide",
+          "hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-oxid",
+          "de": "https://de.wikipedia.org/wiki/Magnesiumoxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1770,6 +2757,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24083",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-szulf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Magnesiumsulfat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7487-88-9",
+        "source_url": "https://www.wikidata.org/wiki/Q288266",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Magnesium_sulfate",
+          "hu": "https://hu.wikipedia.org/wiki/Magn%C3%A9zium-szulf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Magnesiumsulfat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1797,6 +2800,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/444266",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Maleinsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Maleins%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "110-16-7",
+        "source_url": "https://www.wikidata.org/wiki/Q42038",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Maleic_acid",
+          "hu": "https://hu.wikipedia.org/wiki/Maleinsav",
+          "de": "https://de.wikipedia.org/wiki/Maleins%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1824,6 +2843,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/177577",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10034-96-5",
+        "source_url": "https://www.wikidata.org/wiki/Q12447682",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -1849,6 +2878,22 @@
         "cas": "598-62-9",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/11726",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Mang%C3%A1n(II)-karbon%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Mangan(II)-carbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "598-62-9",
+        "source_url": "https://www.wikidata.org/wiki/Q414659",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Manganese(II)_carbonate",
+          "hu": "https://hu.wikipedia.org/wiki/Mang%C3%A1n(II)-karbon%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Mangan(II)-carbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1876,6 +2921,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/10313134",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Mang%C3%A1n(II)-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Mangan(II)-chlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7773-01-5",
+        "source_url": "https://www.wikidata.org/wiki/Q421071",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Manganese(II)_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Mang%C3%A1n(II)-klorid",
+          "de": "https://de.wikipedia.org/wiki/Mangan(II)-chlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1903,6 +2964,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/10313134",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Mang%C3%A1n(II)-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Mangan(II)-chlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7773-01-5",
+        "source_url": "https://www.wikidata.org/wiki/Q421071",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Manganese(II)_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Mang%C3%A1n(II)-klorid",
+          "de": "https://de.wikipedia.org/wiki/Mangan(II)-chlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1928,6 +3005,20 @@
         "cas": "1344-43-0",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/14940",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Mangan(II)-oxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1344-43-0",
+        "source_url": "https://www.wikidata.org/wiki/Q414669",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Manganese(II)_oxide",
+          "de": "https://de.wikipedia.org/wiki/Mangan(II)-oxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -1955,6 +3046,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/177577",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10034-96-5",
+        "source_url": "https://www.wikidata.org/wiki/Q12447682",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -1982,6 +3083,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6093208",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Kalcium-hidroxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Calciumhydroxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1305-62-0",
+        "source_url": "https://www.wikidata.org/wiki/Q182849",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Calcium_hydroxide",
+          "hu": "https://hu.wikipedia.org/wiki/Kalcium-hidroxid",
+          "de": "https://de.wikipedia.org/wiki/Calciumhydroxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2009,6 +3126,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6093208",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Kalcium-hidroxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Calciumhydroxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1305-62-0",
+        "source_url": "https://www.wikidata.org/wiki/Q182849",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Calcium_hydroxide",
+          "hu": "https://hu.wikipedia.org/wiki/Kalcium-hidroxid",
+          "de": "https://de.wikipedia.org/wiki/Calciumhydroxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2034,6 +3167,22 @@
         "cas": "67-56-1",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/887",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Metanol",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Methanol",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "67-56-1",
+        "source_url": "https://www.wikidata.org/wiki/Q14982",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Methanol",
+          "hu": "https://hu.wikipedia.org/wiki/Metanol",
+          "de": "https://de.wikipedia.org/wiki/Methanol"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2059,6 +3208,20 @@
         "cas": "7722-76-1",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24402",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Ammoniumdihydrogenphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7722-76-1",
+        "source_url": "https://www.wikidata.org/wiki/Q419087",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Ammonium_dihydrogen_phosphate",
+          "de": "https://de.wikipedia.org/wiki/Ammoniumdihydrogenphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2084,6 +3247,22 @@
         "cas": "141-43-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/700",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Etanolamin",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Monoethanolamin",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "141-43-5",
+        "source_url": "https://www.wikidata.org/wiki/Q410387",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Ethanolamine",
+          "hu": "https://hu.wikipedia.org/wiki/Etanolamin",
+          "de": "https://de.wikipedia.org/wiki/Monoethanolamin"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2109,6 +3288,22 @@
         "cas": "107-21-1",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/174",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Etil%C3%A9nglikol",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Ethylenglycol",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "107-21-1",
+        "source_url": "https://www.wikidata.org/wiki/Q194207",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Ethylene_glycol",
+          "hu": "https://hu.wikipedia.org/wiki/Etil%C3%A9nglikol",
+          "de": "https://de.wikipedia.org/wiki/Ethylenglycol"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2136,6 +3331,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/516951",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-foszf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Kaliumdihydrogenphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7778-77-0",
+        "source_url": "https://www.wikidata.org/wiki/Q415049",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Monopotassium_phosphate",
+          "hu": "https://hu.wikipedia.org/wiki/K%C3%A1lium-foszf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Kaliumdihydrogenphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2163,6 +3374,20 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/23672064",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumdihydrogenphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7558-80-7",
+        "source_url": "https://www.wikidata.org/wiki/Q415877",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Monosodium_phosphate",
+          "de": "https://de.wikipedia.org/wiki/Natriumdihydrogenphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2188,6 +3413,22 @@
         "cas": "57-55-6",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1030",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Prop%C3%A1n-1%2C2-diol",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/1%2C2-Propandiol",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "57-55-6",
+        "source_url": "https://www.wikidata.org/wiki/Q161495",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Propylene_glycol",
+          "hu": "https://hu.wikipedia.org/wiki/Prop%C3%A1n-1%2C2-diol",
+          "de": "https://de.wikipedia.org/wiki/1%2C2-Propandiol"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2213,6 +3454,20 @@
         "cas": "10124-56-8",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24968",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumhexametaphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10124-56-8",
+        "source_url": "https://www.wikidata.org/wiki/Q3116769",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_hexametaphosphate",
+          "de": "https://de.wikipedia.org/wiki/Natriumhexametaphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2238,6 +3493,22 @@
         "cas": "127-09-3",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/517045",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-acet%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumacetat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "127-09-3",
+        "source_url": "https://www.wikidata.org/wiki/Q339940",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_acetate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-acet%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumacetat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2265,6 +3536,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/517055",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-benzo%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumbenzoat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "532-32-1",
+        "source_url": "https://www.wikidata.org/wiki/Q423971",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_benzoate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-benzo%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumbenzoat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2292,6 +3579,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/516892",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hidrog%C3%A9n-karbon%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumhydrogencarbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "144-55-8",
+        "source_url": "https://www.wikidata.org/wiki/Q179731",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_bicarbonate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hidrog%C3%A9n-karbon%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumhydrogencarbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2319,6 +3622,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/516892",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hidrog%C3%A9n-karbon%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumhydrogencarbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "144-55-8",
+        "source_url": "https://www.wikidata.org/wiki/Q179731",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_bicarbonate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hidrog%C3%A9n-karbon%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumhydrogencarbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2346,6 +3665,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/14798",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hidroxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumhydroxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1310-73-2",
+        "source_url": "https://www.wikidata.org/wiki/Q102769",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_hydroxide",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hidroxid",
+          "de": "https://de.wikipedia.org/wiki/Natriumhydroxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2373,6 +3708,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/14798",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hidroxid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumhydroxid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1310-73-2",
+        "source_url": "https://www.wikidata.org/wiki/Q102769",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_hydroxide",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hidroxid",
+          "de": "https://de.wikipedia.org/wiki/Natriumhydroxid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2398,6 +3749,22 @@
         "cas": "7681-52-9",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/23665760",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hipoklorit",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumhypochlorit",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7681-52-9",
+        "source_url": "https://www.wikidata.org/wiki/Q407204",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_hypochlorite",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-hipoklorit",
+          "de": "https://de.wikipedia.org/wiki/Natriumhypochlorit"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2423,6 +3790,22 @@
         "cas": "497-19-8",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/10340",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-karbon%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumcarbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "497-19-8",
+        "source_url": "https://www.wikidata.org/wiki/Q190227",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_carbonate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-karbon%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumcarbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2448,6 +3831,22 @@
         "cas": "497-19-8",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/10340",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-karbon%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumcarbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "497-19-8",
+        "source_url": "https://www.wikidata.org/wiki/Q190227",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_carbonate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-karbon%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumcarbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2475,6 +3874,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/656671",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-metabiszulfit",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumdisulfit",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7681-57-4",
+        "source_url": "https://www.wikidata.org/wiki/Q284549",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_metabisulfite",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-metabiszulfit",
+          "de": "https://de.wikipedia.org/wiki/Natriumdisulfit"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2500,6 +3915,22 @@
         "cas": "6834-92-0",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/23266",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-szilik%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriummetasilikat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "6834-92-0",
+        "source_url": "https://www.wikidata.org/wiki/Q425397",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_metasilicate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-szilik%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriummetasilikat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2525,6 +3956,20 @@
         "cas": "7631-95-0",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/61424",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriummolybdat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7631-95-0",
+        "source_url": "https://www.wikidata.org/wiki/Q414518",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_molybdate",
+          "de": "https://de.wikipedia.org/wiki/Natriummolybdat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2550,6 +3995,20 @@
         "cas": "15630-89-4",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/159762",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumpercarbonat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "15630-89-4",
+        "source_url": "https://www.wikidata.org/wiki/Q420070",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_percarbonate",
+          "de": "https://de.wikipedia.org/wiki/Natriumpercarbonat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2575,6 +4034,22 @@
         "cas": "10101-50-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/23673458",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-permangan%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumpermanganat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10101-50-5",
+        "source_url": "https://www.wikidata.org/wiki/Q411145",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_permanganate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-permangan%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumpermanganat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2600,6 +4075,22 @@
         "cas": "7775-27-1",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/62655",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-peroxo-diszulf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumpersulfat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7775-27-1",
+        "source_url": "https://www.wikidata.org/wiki/Q419438",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_persulfate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-peroxo-diszulf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumpersulfat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2625,6 +4116,20 @@
         "cas": "10102-18-8",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24934",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumselenit",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10102-18-8",
+        "source_url": "https://www.wikidata.org/wiki/Q414626",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_selenite",
+          "de": "https://de.wikipedia.org/wiki/Natriumselenit"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2650,6 +4155,22 @@
         "cas": "7757-82-6",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24436",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-szulf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumsulfat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7757-82-6",
+        "source_url": "https://www.wikidata.org/wiki/Q211737",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_sulfate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-szulf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumsulfat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2675,6 +4196,20 @@
         "cas": "7758-29-4",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24455",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Pentanatriumtriphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7758-29-4",
+        "source_url": "https://www.wikidata.org/wiki/Q29145",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_triphosphate",
+          "de": "https://de.wikipedia.org/wiki/Pentanatriumtriphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2701,6 +4236,16 @@
         "source_method": "PubChem official CAS-name lookup and returned CID synonyms",
         "status": "VARIABLE_FAMILY_NOT_EXACT_IDENTITY",
         "note": "A single compound record cannot identify the commercial family of variable-ratio sodium silicate solutions."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "1344-09-8",
+        "source_url": "https://www.wikidata.org/wiki/Q72508125",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -2726,6 +4271,22 @@
         "cas": "79-09-4",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1032",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Propionsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Propions%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "79-09-4",
+        "source_url": "https://www.wikidata.org/wiki/Q422956",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Propionic_acid",
+          "hu": "https://hu.wikipedia.org/wiki/Propionsav",
+          "de": "https://de.wikipedia.org/wiki/Propions%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2752,6 +4313,16 @@
         "source_method": "PubChem official CAS-name lookup and returned CID synonyms",
         "status": "SOURCE_FORM_CONTRADICTION",
         "note": "Source title and molecular formula do not agree on the hydration count. No candidate or formula accepted."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10125-13-0",
+        "source_url": "https://www.wikidata.org/wiki/Q27159078",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -2779,6 +4350,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24463",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7758-99-8",
+        "source_url": "https://www.wikidata.org/wiki/Q6135414",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -2806,6 +4387,16 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24463",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7758-99-8",
+        "source_url": "https://www.wikidata.org/wiki/Q6135414",
+        "official_sitelinks": {},
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -2833,6 +4424,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/944",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Sal%C3%A9tromsav",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Salpeters%C3%A4ure",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7697-37-2",
+        "source_url": "https://www.wikidata.org/wiki/Q83320",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Nitric_acid",
+          "hu": "https://hu.wikipedia.org/wiki/Sal%C3%A9tromsav",
+          "de": "https://de.wikipedia.org/wiki/Salpeters%C3%A4ure"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2860,6 +4467,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/313",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Hidrog%C3%A9n-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Chlorwasserstoff",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7647-01-0",
+        "source_url": "https://www.wikidata.org/wiki/Q211086",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Hydrogen_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Hidrog%C3%A9n-klorid",
+          "de": "https://de.wikipedia.org/wiki/Chlorwasserstoff"
+        },
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -2887,6 +4510,22 @@
         "status": "CAS_SEARCH_FOUND_REFERENCE_ONLY",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/313",
         "note": "Earlier candidate withheld or absent; new CAS-string reference is not a product identity or formula assertion."
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Hidrog%C3%A9n-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Chlorwasserstoff",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7647-01-0",
+        "source_url": "https://www.wikidata.org/wiki/Q211086",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Hydrogen_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Hidrog%C3%A9n-klorid",
+          "de": "https://de.wikipedia.org/wiki/Chlorwasserstoff"
+        },
+        "legacy_english_reference_scope": "general orientation, not a verified exact sitelink"
       }
     },
     {
@@ -2912,6 +4551,22 @@
         "cas": "7647-14-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5234",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7647-14-5",
+        "source_url": "https://www.wikidata.org/wiki/Q2314",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-klorid",
+          "de": "https://de.wikipedia.org/wiki/Natriumchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2937,6 +4592,22 @@
         "cas": "62-56-6",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/2723790",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Tiokarbamid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Thioharnstoff",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "62-56-6",
+        "source_url": "https://www.wikidata.org/wiki/Q528995",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Thiourea",
+          "hu": "https://hu.wikipedia.org/wiki/Tiokarbamid",
+          "de": "https://de.wikipedia.org/wiki/Thioharnstoff"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2962,6 +4633,20 @@
         "cas": "112-27-6",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/8172",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Triethylenglycol",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "112-27-6",
+        "source_url": "https://www.wikidata.org/wiki/Q420630",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Triethylene_glycol",
+          "de": "https://de.wikipedia.org/wiki/Triethylenglycol"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -2985,6 +4670,13 @@
         "sameAs": "withheld",
         "status": "NO_SINGLE_CATALOGUE_CAS",
         "note": "No single CAS identifier to resolve. Substance family or mixture remains for documentation review."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "NO_CANDIDATE",
+        "note": "No documented single external reference concept; product identity remains unverified."
       }
     },
     {
@@ -3010,6 +4702,22 @@
         "cas": "68-04-2",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6224",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-citr%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumcitrat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "68-04-2",
+        "source_url": "https://www.wikidata.org/wiki/Q409728",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Trisodium_citrate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-citr%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumcitrat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -3035,6 +4743,22 @@
         "cas": "7601-54-9",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24243",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-foszf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumphosphat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7601-54-9",
+        "source_url": "https://www.wikidata.org/wiki/Q409501",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Trisodium_phosphate",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-foszf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Natriumphosphat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -3060,6 +4784,22 @@
         "cas": "7647-14-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5234",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7647-14-5",
+        "source_url": "https://www.wikidata.org/wiki/Q2314",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-klorid",
+          "de": "https://de.wikipedia.org/wiki/Natriumchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -3086,6 +4826,13 @@
         "source_method": "PubChem official CAS-name lookup and returned CID synonyms",
         "status": "NO_EXACT_CAS_REFERENCE_RETURNED",
         "note": "No exact reference returned by this search; not proof that no authoritative record exists."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "NO_CANDIDATE",
+        "note": "No documented single external reference concept; product identity remains unverified."
       }
     },
     {
@@ -3111,6 +4858,22 @@
         "cas": "7647-14-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5234",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Natriumchlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7647-14-5",
+        "source_url": "https://www.wikidata.org/wiki/Q2314",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Sodium_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/N%C3%A1trium-klorid",
+          "de": "https://de.wikipedia.org/wiki/Natriumchlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -3136,6 +4899,22 @@
         "cas": "7720-78-7",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24393",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Vas(II)-szulf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Eisen(II)-sulfat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7720-78-7",
+        "source_url": "https://www.wikidata.org/wiki/Q214863",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Iron(II)_sulfate",
+          "hu": "https://hu.wikipedia.org/wiki/Vas(II)-szulf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Eisen(II)-sulfat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -3161,6 +4940,22 @@
         "cas": "7720-78-7",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24393",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Vas(II)-szulf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Eisen(II)-sulfat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7720-78-7",
+        "source_url": "https://www.wikidata.org/wiki/Q214863",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Iron(II)_sulfate",
+          "hu": "https://hu.wikipedia.org/wiki/Vas(II)-szulf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Eisen(II)-sulfat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -3186,6 +4981,22 @@
         "cas": "7705-08-0",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24380",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Vas(III)-klorid",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Eisen(III)-chlorid",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "7705-08-0",
+        "source_url": "https://www.wikidata.org/wiki/Q399771",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Iron(III)_chloride",
+          "hu": "https://hu.wikipedia.org/wiki/Vas(III)-klorid",
+          "de": "https://de.wikipedia.org/wiki/Eisen(III)-chlorid"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -3211,6 +5022,22 @@
         "cas": "10028-22-5",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/24826",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikipedia_hu": "https://hu.wikipedia.org/wiki/Vas(III)-szulf%C3%A1t",
+      "wikipedia_de": "https://de.wikipedia.org/wiki/Eisen(III)-sulfat",
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "CAS_RECORDED_IN_REFERENCE_CONCEPT",
+        "cas": "10028-22-5",
+        "source_url": "https://www.wikidata.org/wiki/Q409021",
+        "official_sitelinks": {
+          "en": "https://en.wikipedia.org/wiki/Iron(III)_sulfate",
+          "hu": "https://hu.wikipedia.org/wiki/Vas(III)-szulf%C3%A1t",
+          "de": "https://de.wikipedia.org/wiki/Eisen(III)-sulfat"
+        },
+        "legacy_english_reference_scope": "official concept sitelink"
       }
     },
     {
@@ -3235,6 +5062,13 @@
         "cas": "1317-38-0",
         "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/164827",
         "source_method": "PubChem official CID properties and synonyms lookup"
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "NO_CANDIDATE",
+        "note": "No documented single external reference concept; product identity remains unverified."
       }
     },
     {
@@ -3258,10 +5092,19 @@
         "sameAs": "withheld",
         "status": "NO_SINGLE_CATALOGUE_CAS",
         "note": "No single CAS identifier to resolve. Substance family or mixture remains for documentation review."
+      },
+      "wikidata_source_review": {
+        "checked_on": "2026-12-31",
+        "scope": "reference concept only, commercial identity unverified",
+        "sameAs": "withheld",
+        "status": "NO_CANDIDATE",
+        "note": "No documented single external reference concept; product identity remains unverified."
       }
     }
   ],
   "sameAs_policy": "sameAs only when substance form is unambiguous and human-confirmed; CAS alone is insufficient for solutions, hydrates, mixtures and regenerated grades.",
   "pubchem_cas_review_policy": "PubChem CAS lookup and synonym membership are source observations only. They do not confirm a commercial grade, solution, hydrate, mixture, product formula, suitability, supplier documentation or exact sameAs. A supplier SDS and material-form review remain necessary. Earlier candidate mappings without exact CAS evidence are withheld.",
-  "pubchem_cas_reviewed_on": "2026-12-31"
+  "pubchem_cas_reviewed_on": "2026-12-31",
+  "wikidata_source_reviewed_on": "2026-12-31",
+  "wikidata_source_review_policy": "Wikidata CAS-string and official sitelink observations identify reference concepts only, not the commercial grade, form or product; no sameAs, supplier approval, compliance or formula is inferred. Legacy English Wikipedia orientation links can be broader than a Wikidata item."
 }

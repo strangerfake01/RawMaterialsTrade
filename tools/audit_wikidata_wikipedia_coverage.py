@@ -12,7 +12,8 @@ from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 products = json.loads((ROOT / "products-multilingual.json").read_text(encoding="utf-8"))
-entities = json.loads((ROOT / "entity-registry.json").read_text(encoding="utf-8"))["entities"]
+registry = json.loads((ROOT / "entity-registry.json").read_text(encoding="utf-8"))
+entities = registry["entities"]
 ids = [p["id"] for p in products]
 registered = [e["id"] for e in entities]
 assert len(ids) == len(set(ids)) == 127, "Expected 127 unique products"
@@ -42,6 +43,21 @@ for e in entities:
                     or not unquote(parsed.path[len("/wiki/"):]).strip()
                     or parsed.query or parsed.fragment or parsed.username or parsed.password):
                 errors.append(f"{pid}: malformed or noncanonical {lang} Wikipedia article URL")
+    # Source-checked CAS membership is not a grade/form identity assertion.
+    review = e.get("wikidata_source_review") or {}
+    if not registry.get("wikidata_source_reviewed_on") or review.get("checked_on") != registry["wikidata_source_reviewed_on"] or review.get("sameAs") != "withheld":
+        errors.append(f"{pid}: missing or promoted Wikidata reference review")
+    if review.get("status") == "CAS_RECORDED_IN_REFERENCE_CONCEPT":
+        if review.get("source_url") != "https://www.wikidata.org/wiki/" + str(qid) or review.get("cas") != e.get("cas"):
+            errors.append(f"{pid}: invalid source concept locator")
+        for lang in ("hu", "de"):
+            if e.get("wikipedia_" + lang) != (review.get("official_sitelinks") or {}).get(lang):
+                errors.append(f"{pid}: localized sitelink does not match the recorded source")
+    elif review.get("status") in ("FORM_NOT_CONFIRMED", "NO_CANDIDATE"):
+        if qid or any(e.get("wikipedia_" + lang) for lang in language_domains):
+            errors.append(f"{pid}: an unresolved source concept was published as a candidate")
+    else:
+        errors.append(f"{pid}: missing Wikidata review state")
     # Automated PubChem CID/formula candidates are not verified product identities.
     # Never allow them to become approved registry data without provenance.
     if e.get("pubchem_status") != "verified":

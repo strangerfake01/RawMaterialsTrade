@@ -60,6 +60,8 @@ jobs:
         run: python3 tools/audit_chemical_search_landing.py
       - name: Check multilingual product alternative links
         run: python3 tools/audit_product_alternatives.py
+      - name: Verify localized contextual procurement links
+        run: python3 tools/apply_contextual_procurement_links.py --check
       - name: Audit Wikidata and multilingual Wikipedia candidate coverage
         run: python3 tools/audit_wikidata_wikipedia_coverage.py
       - name: Prevent unreviewed chemical identity claims in 378 product schemas
