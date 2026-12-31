@@ -1,0 +1,98 @@
+{
+  "en-glicin-industrial.html": [
+    [
+      "When is Glycine suitable for food or pharmacopoeial use?",
+      "Food or pharmacopoeial suitability is not automatic from the chemical name. It depends on the selected grade, intended use and current supplier documentation (including any food-contact or pharmacopoeial evidence requested for that offer)."
+    ],
+    [
+      "How is the chemical identity of Glycine verified?",
+      "Identity is anchored on CAS 56-40-6, EC 200-272-2, formula C₂H₅NO₂. Final commercial identity still requires the selected supplier SDS/TDS for the offered grade; Wikipedia/Wikidata links support disambiguation only."
+    ],
+    [
+      "What should I send to request Glycine?",
+      "State whether glycine is requested for an industrial, food or feed application, the required grade and analytical specification, quantity, packaging, delivery location and applicable documents. The catalogue identity CAS 56-40-6 alone does not establish grade or suitability."
+    ]
+  ],
+  "hu-glicin-industrial.html": [
+    [
+      "Milyen feltételei vannak az élelmiszeripari vagy gyógyszerkönyvi felhasználásnak? – Glicin",
+      "Az alkalmasság nem következik automatikusan a kémiai névből. A kiválasztott minőségen, a tervezett felhasználáson és az aktuális beszállítói dokumentáción múlik."
+    ],
+    [
+      "Hogyan ellenőrizzük a kémiai azonosságot? – Glicin",
+      "Az azonosság kiindulópontja: CAS 56-40-6, EK 200-272-2, képlet C₂H₅NO₂. A végleges kereskedelmi azonosságot a kiválasztott beszállító SDS/TDS dokumentumaival erősítjük meg."
+    ],
+    [
+      "Mit adjon meg az ajánlatkérésben? – Glicin",
+      "Jelezze, hogy ipari, élelmiszer- vagy takarmányipari felhasználásra keres glicint, adja meg a szükséges minőséget, analitikai specifikációt, mennyiséget, kiszerelést, szállítási helyet és dokumentumokat. A CAS 56-40-6 katalógusazonosság önmagában nem igazolja a minőséget vagy az alkalmasságot."
+    ]
+  ],
+  "de-at-glicin-industrial.html": [
+    [
+      "Wann ist Glycin für Lebensmittel- oder Arzneibuchanwendungen geeignet?",
+      "Die Eignung folgt nicht automatisch aus dem chemischen Namen. Maßgeblich sind gewählte Qualität, Verwendungszweck und aktuelle Lieferantendokumentation."
+    ],
+    [
+      "Wie wird die chemische Identität von Glycin abgesichert?",
+      "Ausgangspunkt: CAS 56-40-6, EG 200-272-2, Formel C₂H₅NO₂. Die endgültige kommerzielle Identität wird mit SDS/TDS der gewählten Lieferantenqualität bestätigt."
+    ],
+    [
+      "Welche Angaben brauche ich für eine Anfrage zu Glycin?",
+      "Geben Sie an, ob Sie Glycin für Industrie-, Lebensmittel- oder Futtermittelanwendungen benötigen, sowie Zielqualität, Analysenspezifikation, Menge, Verpackung, Lieferort und erforderliche Unterlagen. CAS 56-40-6 allein belegt keine Qualität oder Eignung."
+    ]
+  ],
+  "en-copper-oxide-feed.html": [
+    [
+      "Does the catalogue identify copper(I) oxide or copper(II) oxide?",
+      "This entry identifies copper(II) oxide (CuO, CAS 1317-38-0), not a different copper compound. A request for feed use must identify the exact offered grade and intended application; the current supplier specification and relevant feed evidence must be verified before an offer can establish suitability."
+    ],
+    [
+      "What feed-specific checks apply to Copper(II) oxide?",
+      "For feed use, confirm the exact composition/identity, intended feed application and current supplier documents. Where feed-additive authorisation or GMP+ scope is relevant, it must match the exact product and supplier — catalogue listing alone is not approval."
+    ],
+    [
+      "How is the chemical identity of Copper(II) oxide verified?",
+      "Identity is anchored on CAS 1317-38-0, EC 215-269-1, formula CuO. Final commercial identity still requires the selected supplier SDS/TDS for the offered grade."
+    ],
+    [
+      "What should I send to request Copper(II) oxide?",
+      "Send the exact copper compound and intended feed application, target specification, quantity, packaging preference, delivery location and required supplier documentation. Any commercial or regulatory suitability must be confirmed for the offered product."
+    ]
+  ],
+  "hu-rez-oxid-feed.html": [
+    [
+      "Réz(I)-oxidot vagy réz(II)-oxidot jelöl a katalógus?",
+      "Ez a tétel réz(II)-oxidot (CuO, CAS 1317-38-0) jelöl, nem más rézvegyületet. Takarmánycélú megkeresésben a pontos ajánlott minőséget és felhasználást kell azonosítani; az alkalmassághoz a beszállítói specifikáció és a releváns takarmányipari bizonyíték ellenőrzése szükséges."
+    ],
+    [
+      "Mit kell ellenőrizni takarmányipari felhasználás előtt? – Réz(II)-oxid (takarmányipari alapanyag)",
+      "Igazolni kell a pontos összetételt/azonosságot, a takarmánycélú felhasználást és az aktuális beszállítói dokumentumokat. Ahol engedélyezés vagy GMP+ hatókör releváns, az a konkrét termékre és beszállítóra vonatkozik."
+    ],
+    [
+      "Hogyan ellenőrizzük a kémiai azonosságot? – Réz(II)-oxid (takarmányipari alapanyag)",
+      "Az azonosság kiindulópontja: CAS 1317-38-0, EK 215-269-1, képlet CuO. A végleges kereskedelmi azonosságot a kiválasztott beszállító SDS/TDS dokumentumaival erősítjük meg."
+    ],
+    [
+      "Mit adjon meg az ajánlatkérésben? – Réz(II)-oxid (takarmányipari alapanyag)",
+      "Adja meg a pontos rézvegyületet, a takarmánycélú felhasználást, célminőséget, mennyiséget, kívánt kiszerelést, szállítási helyet és a kért beszállítói dokumentumokat. A kereskedelmi és szabályozási alkalmasság a konkrét ajánlott terméknél ellenőrzendő."
+    ]
+  ],
+  "de-at-kupferoxid-futtermittel.html": [
+    [
+      "Bezieht sich der Katalogeintrag auf Kupfer(I)-oxid oder Kupfer(II)-oxid?",
+      "Dieser Eintrag bezeichnet Kupfer(II)-oxid (CuO, CAS 1317-38-0), keine andere Kupferverbindung. Bei einer Futtermittelanfrage sind angebotene Qualität und Verwendungszweck genau zu bestimmen; die Eignung hängt von der Prüfung der aktuellen Lieferantenspezifikation und relevanter Futtermittelnachweise ab."
+    ],
+    [
+      "Welche futtermittelbezogenen Prüfungen gelten für Kupfer(II)-oxid für Futtermittel?",
+      "Zu bestätigen sind genaue Zusammensetzung/Identität, Verwendungszweck und aktuelle Lieferantendokumente. Zulassung oder GMP+-Geltung muss zum konkreten Produkt und Lieferanten passen."
+    ],
+    [
+      "Wie wird die chemische Identität von Kupfer(II)-oxid für Futtermittel abgesichert?",
+      "Ausgangspunkt: CAS 1317-38-0, EG 215-269-1, Formel CuO. Die endgültige kommerzielle Identität wird mit SDS/TDS der gewählten Lieferantenqualität bestätigt."
+    ],
+    [
+      "Welche Angaben brauche ich für eine Anfrage zu Kupfer(II)-oxid für Futtermittel?",
+      "Bitte genaue Kupferverbindung, Futtermittel-Verwendungszweck, Zielspezifikation, Menge, gewünschte Verpackung, Lieferort und benötigte Lieferantennachweise angeben. Handels- und regulatorische Eignung sind für die angebotene Ware zu bestätigen."
+    ]
+  ]
+}

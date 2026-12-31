@@ -542,6 +542,9 @@ def main() -> None:
             pc = pc_by_cas.get(cas or "") if cas else None
             wd = wd_by_cas.get(cas or "") if cas else None
             faqs = faqs_for(lang, p, flags, pc, wd)
+            overrides = json.loads((ROOT / "config/procurement-faq-overrides.json").read_text(encoding="utf-8"))
+            if name in overrides:
+                faqs = [tuple(pair) for pair in overrides[name]]
             html = replace_faq_and_checkpoints(
                 html,
                 lang,
