@@ -620,7 +620,7 @@ function initHeroHoverVideo(){
     const start=()=>{
       if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       hero.classList.add('hero-video-active');
-      if(!prepared){ video.load(); prepared=true; }
+      if(!prepared){ const image=hero.querySelector('.hero-poster img'); if(image && image.currentSrc) video.poster=image.currentSrc; video.load(); prepared=true; }
       const p=video.play();
       if(p && typeof p.catch==='function') p.catch(()=>{});
     };
