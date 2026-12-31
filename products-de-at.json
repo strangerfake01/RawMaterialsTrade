@@ -3385,7 +3385,9 @@
       "alternateNames": [
         "Monoethylenglykol (MEG)",
         "Monoethylene Glycol (MEG)",
-        "Monoetilén-glikol"
+        "Monoetilén-glikol",
+        "Ethylenglykol",
+        "Ethan-1,2-diol"
       ],
       "description": "Monoethylenglykol (MEG) — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Frostschutz- und Wärmeträgerflüssigkeit, PET-/Polyesterharzproduktion, industrielles Kühlmittel. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
       "categories": [
@@ -3394,8 +3396,7 @@
       "applications": [
         "Frostschutz- und Wärmeträgerflüssigkeit",
         "PET-/Polyesterharzproduktion",
-        "industrielles Kühlmittel",
-        "Lösungsmittel in kosmetischen Formulierungen"
+        "industrielles Kühlmittel"
       ],
       "identity": {
         "CAS": [

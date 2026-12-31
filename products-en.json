@@ -3386,17 +3386,18 @@
       "alternateNames": [
         "Monoethylene Glycol (MEG)",
         "Monoetilén-glikol",
-        "Monoethylenglykol (MEG)"
+        "Monoethylenglykol (MEG)",
+        "Ethylene glycol",
+        "Ethane-1,2-diol"
       ],
-      "description": "Colourless, viscous diol. Primary use as antifreeze base and polyester resin intermediate. Also used in cosmetic formulations.",
+      "description": "Colourless, viscous diol. Primary use as antifreeze base and polyester resin intermediate.",
       "categories": [
         "Industrial Chemicals"
       ],
       "applications": [
         "antifreeze and heat transfer fluid",
         "PET polyester resin production",
-        "industrial coolant",
-        "cosmetic solvent"
+        "industrial coolant"
       ],
       "identity": {
         "CAS": [

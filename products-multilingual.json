@@ -9666,17 +9666,16 @@
       "Industriechemikalien"
     ],
     "primary_category": "industrial",
-    "short_description_en": "Colourless, viscous diol. Primary use as antifreeze base and polyester resin intermediate. Also used in cosmetic formulations.",
+    "short_description_en": "Colourless, viscous diol. Primary use as antifreeze base and polyester resin intermediate.",
     "short_description_hu": "Monoetilén-glikol — Kétértékű alkohol, hűtőfolyadékok és poliésztergyártás alapanyaga. A konkrét minőség, koncentráció és dokumentáció B2B ajánlatkérés során kerül megerősítésre.",
     "short_description_de": "Monoethylenglykol (MEG) — B2B-Rohstoff, der typischerweise in folgenden Anwendungsbereichen eingesetzt wird: Frostschutz- und Wärmeträgerflüssigkeit, PET-/Polyesterharzproduktion, industrielles Kühlmittel. Konkrete Qualität und Dokumentation werden im Rahmen der Anfrage bestätigt.",
-    "what_it_is_en": "Monoethylene Glycol (MEG) is a B2B chemical raw material used in industrial chemicals, cosmetics & personal care contexts. Final suitability depends on grade, concentration and supplier SDS/TDS/CoA documentation. Formula: C₂H₆O₂.",
+    "what_it_is_en": "Monoethylene Glycol (MEG) is a B2B chemical raw material used in industrial chemical applications. Final suitability depends on grade, concentration and supplier SDS/TDS/CoA documentation. Formula: C₂H₆O₂.",
     "what_it_is_hu": "A Raw Materials Trade Kft. B2B alapanyag-portfóliójában szereplő anyag: Monoetilén-glikol. A végleges alkalmasságot, besorolást, kezelést, szállítást és szabályozási megfelelést hivatalos SDS/TDS/CoA és beszállítói dokumentáció alapján kell megerősíteni.",
-    "what_it_is_de": "Monoethylenglykol (MEG) ist ein B2B-Chemierohstoff für industriechemikalien, kosmetik- und körperpflege-rohstoffe. Die endgültige Eignung hängt von Qualität, Konzentration und Lieferanten-SDS/TDS ab. Formel: C₂H₆O₂.",
+    "what_it_is_de": "Monoethylenglykol (MEG) ist ein B2B-Chemierohstoff für industrielle chemische Anwendungen. Die endgültige Eignung hängt von Qualität, Konzentration und Lieferanten-SDS/TDS ab. Formel: C₂H₆O₂.",
     "applications_en": [
       "antifreeze and heat transfer fluid",
       "PET polyester resin production",
-      "industrial coolant",
-      "cosmetic solvent"
+      "industrial coolant"
     ],
     "applications_hu": [
       "Fagyálló, hűtőfolyadék, PET és poliésztergyanta-gyártás."
@@ -9684,8 +9683,7 @@
     "applications_de": [
       "Frostschutz- und Wärmeträgerflüssigkeit",
       "PET-/Polyesterharzproduktion",
-      "industrielles Kühlmittel",
-      "Lösungsmittel in kosmetischen Formulierungen"
+      "industrielles Kühlmittel"
     ],
     "technical_identity": {
       "cas": "107-21-1",
@@ -9700,17 +9698,23 @@
       "synonyms_en": [
         "Monoethylene Glycol (MEG)",
         "Monoetilén-glikol",
-        "Monoethylenglykol (MEG)"
+        "Monoethylenglykol (MEG)",
+        "Ethylene glycol",
+        "Ethane-1,2-diol"
       ],
       "synonyms_hu": [
         "Monoetilén-glikol",
         "Monoethylene Glycol (MEG)",
-        "Monoethylenglykol (MEG)"
+        "Monoethylenglykol (MEG)",
+        "Etilén-glikol",
+        "Etán-1,2-diol"
       ],
       "synonyms_de": [
         "Monoethylenglykol (MEG)",
         "Monoethylene Glycol (MEG)",
-        "Monoetilén-glikol"
+        "Monoetilén-glikol",
+        "Ethylenglykol",
+        "Ethan-1,2-diol"
       ],
       "grade_en": "Offered grade, purity, concentration and form are confirmed after contact from the selected supplier's current documents.",
       "grade_hu": "A kínálható minőség, tisztaság, koncentráció és forma a kiválasztott beszállító aktuális dokumentációja alapján, kapcsolatfelvétel után igazolható.",
