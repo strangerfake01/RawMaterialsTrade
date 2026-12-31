@@ -36,6 +36,10 @@ jobs:
         run: python3 tools/audit_homepage_catalogue_count.py
       - name: Reject unverified chemical identity source claims
         run: python3 tools/audit_chemical_source_integrity.py
+      - name: Validate CAS reference observations and withhold unverified commercial identity
+        run: python3 tools/audit_pubchem_cas_references.py
+      - name: Check printed certificate expiry and public document integrity
+        run: python3 tools/audit_priority_procurement_and_certificates.py
       - name: Check product summaries, localized privacy links and HTML alternates
         run: python3 tools/audit_product_reader_contract.py
       - name: Check all same-origin anchor targets and certificates
