@@ -208,6 +208,27 @@ unique_ratio = (len(set(en_first)) / len(en_first)) if en_first else 0
 if unique_ratio < 0.7:
     errors.append(f"EN first-FAQ uniqueness too low: {unique_ratio:.2%} ({len(set(en_first))}/{len(en_first)})")
 
+# Reviewed procurement wording: general chemical names are not grade/availability claims.
+meg_id = "monoetilen-glikol-industrial"
+meg_aliases = {
+    "en": ("en", "Ethylene glycol", "Ethane-1,2-diol"),
+    "hu": ("hu", "Etilén-glikol", "Etán-1,2-diol"),
+    "de-at": ("de", "Ethylenglykol", "Ethan-1,2-diol"),
+}
+meg_master = next(x for x in json.loads((ROOT / "products-multilingual.json").read_text(encoding="utf-8")) if x["id"] == meg_id)
+for prefix, (lang, *aliases) in meg_aliases.items():
+    projection = next(x for x in json.loads((ROOT / f"products-{prefix}.json").read_text(encoding="utf-8"))["products"] if x["id"] == meg_id)
+    page = (ROOT / f"{prefix}-{meg_id}.html").read_text(encoding="utf-8")
+    fields = [meg_master[f"short_description_{lang}"], meg_master[f"what_it_is_{lang}"], *meg_master[f"applications_{lang}"], projection["description"], *projection["applications"]]
+    if re.search(r"cosmeti|kosmeti|kozmeti", " ".join(fields), re.I):
+        errors.append(f"{prefix}: MEG cosmetic use is not verified for the catalogue offer")
+    if any(a not in meg_master["technical_identity"][f"synonyms_{lang}"] or a not in projection["alternateNames"] or a not in page for a in aliases):
+        errors.append(f"{prefix}: verified general MEG synonyms missing")
+    if projection.get("sameAs"):
+        errors.append(f"{prefix}: general MEG reference is not equivalent to a commercial offer")
+    if "https://pubchem.ncbi.nlm.nih.gov/compound/174" not in page:
+        errors.append(f"{prefix}: MEG general substance source link missing")
+
 # Entity registry sameAs policy sanity
 entity_path = ROOT / "entity-registry.json"
 if entity_path.is_file():
