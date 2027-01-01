@@ -1,0 +1,41 @@
+{
+  "en-natrium-acetat-vizmentes-3h2o-industrial.html": {
+    "label": "General chemical references (not commercial grade verification):",
+    "links": [
+      {
+        "label": "Anhydrous sodium acetate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/517045"
+      },
+      {
+        "label": "Sodium acetate trihydrate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/23665404"
+      }
+    ]
+  },
+  "hu-natrium-acetat-vizmentes-3h2o-industrial.html": {
+    "label": "Általános kémiai források (nem kereskedelmi minőségigazolás):",
+    "links": [
+      {
+        "label": "Vízmentes nátrium-acetát",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/517045"
+      },
+      {
+        "label": "Nátrium-acetát-trihidrát",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/23665404"
+      }
+    ]
+  },
+  "de-at-natrium-acetat-vizmentes-3h2o-industrial.html": {
+    "label": "Allgemeine chemische Referenzen (kein Nachweis der Handelsqualität):",
+    "links": [
+      {
+        "label": "Wasserfreies Natriumacetat",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/517045"
+      },
+      {
+        "label": "Natriumacetat-Trihydrat",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/23665404"
+      }
+    ]
+  }
+}

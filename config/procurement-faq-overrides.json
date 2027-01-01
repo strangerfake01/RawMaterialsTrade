@@ -94,5 +94,47 @@
       "Welche Angaben brauche ich für eine Anfrage zu Kupfer(II)-oxid für Futtermittel?",
       "Bitte genaue Kupferverbindung, Futtermittel-Verwendungszweck, Zielspezifikation, Menge, gewünschte Verpackung, Lieferort und benötigte Lieferantennachweise angeben. Handels- und regulatorische Eignung sind für die angebotene Ware zu bestätigen."
     ]
+  ],
+  "en-natrium-acetat-vizmentes-3h2o-industrial.html": [
+    [
+      "Are anhydrous sodium acetate and sodium acetate trihydrate the same form?",
+      "No. The catalogue family groups two possible forms: anhydrous sodium acetate (CAS 127-09-3, C₂H₃NaO₂) and sodium acetate trihydrate (CAS 6131-90-4, C₂H₃NaO₂·3H₂O). The trihydrate contains water of crystallisation; specify the required form, not just the family name."
+    ],
+    [
+      "Why does the hydrate form matter for procurement?",
+      "The water contribution and assay basis can differ. Confirm the required form, assay basis and water-content specification against the intended process and supplier SDS/TDS or batch-specific CoA. The chemical references identify general substances only; they do not prove commercial availability or a suitable grade."
+    ],
+    [
+      "What should I send with a sodium acetate enquiry?",
+      "Please specify anhydrous or trihydrate, the intended use and target specification, quantity and unit, preferred packaging, delivery location and timing, and required documents. Any different form requires separate assessment and your approval before substitution."
+    ]
+  ],
+  "hu-natrium-acetat-vizmentes-3h2o-industrial.html": [
+    [
+      "A vízmentes nátrium-acetát és a nátrium-acetát-trihidrát azonos forma?",
+      "Nem. A katalóguscsalád két lehetséges formát fog össze: a vízmentes nátrium-acetátot (CAS 127-09-3, C₂H₃NaO₂) és a nátrium-acetát-trihidrátot (CAS 6131-90-4, C₂H₃NaO₂·3H₂O). A trihidrát kristályvizet tartalmaz; ajánlatkéréskor a kívánt formát is meg kell adni."
+    ],
+    [
+      "Miért fontos a hidrátforma a beszerzésnél?",
+      "A vízbevitel és a hatóanyag-tartalom számítási alapja eltérhet. A kívánt formát, a hatóanyag-tartalom számítási alapját és a víztartalmi specifikációt a felhasználás, a beszállítói SDS/TDS vagy a tételszintű CoA alapján kell egyeztetni. A kémiai források az általános anyagazonosítást segítik; nem igazolnak kereskedelmi elérhetőséget vagy alkalmas minőséget."
+    ],
+    [
+      "Mit adjon meg nátrium-acetát ajánlatkérésekor?",
+      "Adja meg, hogy vízmentes vagy trihidrát formát keres, továbbá a felhasználást, a kívánt specifikációt, a mennyiséget és mértékegységet, kiszerelési igényét, a szállítási helyet, határidőt és dokumentumigényt. Más forma csak külön értékelés és az Ön jóváhagyása után helyettesítheti a kért anyagot."
+    ]
+  ],
+  "de-at-natrium-acetat-vizmentes-3h2o-industrial.html": [
+    [
+      "Sind wasserfreies Natriumacetat und Natriumacetat-Trihydrat dieselbe Form?",
+      "Nein. Die Katalogfamilie umfasst zwei mögliche Formen: wasserfreies Natriumacetat (CAS 127-09-3, C₂H₃NaO₂) und Natriumacetat-Trihydrat (CAS 6131-90-4, C₂H₃NaO₂·3H₂O). Das Trihydrat enthält Kristallwasser; geben Sie bei der Anfrage die benötigte Form an."
+    ],
+    [
+      "Warum ist die Hydratform für die Beschaffung relevant?",
+      "Wassereintrag und Bezugsbasis des Gehalts können sich unterscheiden. Klären Sie die benötigte Form, die Bezugsbasis der Gehaltsangabe und die Wassergehaltsspezifikation anhand der Anwendung, des Lieferanten-SDS/TDS oder des chargenbezogenen CoA. Die chemischen Referenzen dienen der allgemeinen Stoffidentifikation; sie belegen weder Verfügbarkeit noch eine geeignete Handelsqualität."
+    ],
+    [
+      "Welche Angaben sind für eine Natriumacetat-Anfrage erforderlich?",
+      "Nennen Sie die benötigte wasserfreie oder Trihydrat-Form, den Verwendungszweck und die Zielspezifikation, Menge und Einheit, gewünschte Verpackung, Lieferort, Termin und erforderliche Unterlagen. Eine andere Form erfordert eine gesonderte Prüfung und Ihre Zustimmung vor einem Austausch."
+    ]
   ]
 }
