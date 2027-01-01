@@ -7,6 +7,7 @@ Skips open PR #13 reserved pages. Does not invent commercial specs.
 from __future__ import annotations
 
 import json
+import html as html_lib
 import re
 import shutil
 import sys
@@ -317,11 +318,20 @@ def checkpoints_html(lang: str, p: dict, flags: dict, pc: dict | None, wd: dict 
     return f'<section class="product-checkpoints" aria-labelledby="checkpointsHeading"><h2 id="checkpointsHeading">{title}</h2><ul>{"".join(items)}</ul></section>'
 
 
-def faq_section(lang: str, faqs: list[tuple[str, str]], qualify_href: str) -> str:
+def faq_reference_html(filename: str) -> str:
+    sources = json.loads((ROOT / "config/procurement-faq-sources.json").read_text(encoding="utf-8"))
+    item = sources.get(filename)
+    if not item:
+        return ""
+    links = " · ".join(f'<a href="{html_lib.escape(r["url"], quote=True)}">{html_lib.escape(r["label"])}</a>' for r in item["links"])
+    return f'<p class="microcopy product-faq-references">{html_lib.escape(item["label"])} {links}</p>'
+
+
+def faq_section(lang: str, faqs: list[tuple[str, str]], qualify_href: str, filename: str = "") -> str:
     label = {"en": "See the qualification method", "hu": "Tekintse meg a minősítési módszert", "de": "Zur Qualifizierungsmethode"}[lang]
     h2 = {"en": "Purchasing questions for this material", "hu": "Beszerzési kérdések ehhez az anyaghoz", "de": "Beschaffungsfragen zu diesem Stoff"}[lang]
     body = "".join(f'<details class="sub-accordion rich-accordion"><summary>{q}</summary><p>{a}</p></details>' for q, a in faqs)
-    return f'<section class="product-faq" aria-labelledby="productFaqHeading"><h2 id="productFaqHeading">{h2}</h2>{body}<p class="microcopy"><a href="{qualify_href}">{label}</a></p></section>'
+    return f'<section class="product-faq" aria-labelledby="productFaqHeading"><h2 id="productFaqHeading">{h2}</h2>{body}<p class="microcopy"><a href="{qualify_href}">{label}</a></p>{faq_reference_html(filename)}</section>'
 
 
 def replace_faq_and_checkpoints(html: str, lang: str, section_faq: str, section_cp: str) -> str:
@@ -548,7 +558,7 @@ def main() -> None:
             html = replace_faq_and_checkpoints(
                 html,
                 lang,
-                faq_section(lang, faqs, qualify[lang]),
+                faq_section(lang, faqs, qualify[lang], name),
                 checkpoints_html(lang, p, flags, pc, wd),
             )
             html = update_faq_jsonld(html, f"https://www.rawmaterialstrade.com/{name}", faqs)
